@@ -1,8 +1,8 @@
 {
-  "equity": 91028.58,
+  "equity": 91432.92,
   "starting_equity": 100000.0,
   "day_start_equity": 91028.58,
-  "week_start_equity": 90500.72,
+  "week_start_equity": 91028.58,
   "positions": {
     "AMAT": {
       "qty": 17,
@@ -36,21 +36,21 @@
     }
   },
   "trades_today": 0,
-  "total_exposure": 35244.7667,
-  "long_market_value": 35244.7667,
+  "total_exposure": 35649.1075,
+  "long_market_value": 35649.1075,
   "short_exposure": 0,
   "crypto_exposure": 0,
   "gross_exposure_pct": 86.26,
   "cash": 55783.81,
-  "day_pnl": 0.0,
-  "day_pnl_pct": 0.0,
-  "week_pnl": 527.86,
-  "week_pnl_pct": 0.005833,
+  "day_pnl": 404.34,
+  "day_pnl_pct": 0.004442,
+  "week_pnl": 404.34,
+  "week_pnl_pct": 0.004442,
   "halted": false,
   "halt_reason": null,
   "halt_until": null,
-  "last_updated": "2026-11-28T02:43:25.013610+00:00",
-  "week_start_iso_week": "2026-W48",
+  "last_updated": "2026-11-30T14:41:27.822840+00:00",
+  "week_start_iso_week": "2026-W49",
   "halt_clears_consumed": [
     "set_at=|reason=Kill switch: 73.94% drawdown|changed_at=2026-10-23"
   ],
@@ -114,6 +114,6 @@
   "last_close_session_date": "2026-11-27",
   "last_eod_session_date": "2026-11-27",
   "last_eod_completed_at": "2026-11-28T02:43:24.970697+00:00",
-  "week_start_set_at": "2026-11-23T14:40:38.641050+00:00",
-  "week_start_source": "prior close 2026-11-20"
+  "week_start_set_at": "2026-11-30T14:41:25.644265+00:00",
+  "week_start_source": "prior close 2026-11-27"
 }
