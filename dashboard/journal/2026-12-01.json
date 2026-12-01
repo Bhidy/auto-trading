@@ -1,0 +1,106 @@
+[
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T09:23:11.380224+00:00",
+    "mode": "end-of-day",
+    "account": {
+      "equity": 91396.61,
+      "cash": 55783.81,
+      "portfolio_value": 91396.61,
+      "daily_pnl": 368.02999999999884,
+      "daily_pnl_pct": 0.404
+    },
+    "positions": [
+      {
+        "symbol": "AMAT",
+        "qty": "17",
+        "market_value": "5630.74",
+        "unrealized_pl": "-780.13",
+        "unrealized_plpc": "-0.12169"
+      },
+      {
+        "symbol": "DE",
+        "qty": "10",
+        "market_value": "6589.6",
+        "unrealized_pl": "226.7",
+        "unrealized_plpc": "0.03563"
+      },
+      {
+        "symbol": "MPC",
+        "qty": "15",
+        "market_value": "5574.6",
+        "unrealized_pl": "1500.645",
+        "unrealized_plpc": "0.36835"
+      },
+      {
+        "symbol": "MRK",
+        "qty": "43",
+        "market_value": "6112.88",
+        "unrealized_pl": "-91.100015",
+        "unrealized_plpc": "-0.01468"
+      },
+      {
+        "symbol": "PSX",
+        "qty": "24",
+        "market_value": "5839.2",
+        "unrealized_pl": "1547.52",
+        "unrealized_plpc": "0.36059"
+      },
+      {
+        "symbol": "SLB",
+        "qty": "118",
+        "market_value": "5865.78",
+        "unrealized_pl": "470.139966",
+        "unrealized_plpc": "0.08713"
+      }
+    ],
+    "learning": {
+      "metrics_7d": {
+        "total_trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "avg_pnl_pct": -24.65,
+        "avg_win_pct": 0,
+        "avg_loss_pct": -24.65,
+        "win_loss_ratio": 0.0,
+        "max_win_pct": -24.65,
+        "max_loss_pct": -24.65,
+        "expectancy": -1656.28,
+        "total_pnl": -1656.28,
+        "partial_trims_excluded": 1,
+        "profit_factor": 0.0,
+        "per_trade_sharpe": 0,
+        "sharpe_estimate": 0
+      },
+      "metrics_30d": {
+        "total_trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate": 0.667,
+        "avg_pnl_pct": -4.75,
+        "avg_win_pct": 5.2,
+        "avg_loss_pct": -24.65,
+        "win_loss_ratio": 0.21,
+        "max_win_pct": 8.47,
+        "max_loss_pct": -24.65,
+        "expectancy": -328.75,
+        "total_pnl": -963.05,
+        "partial_trims_excluded": 2,
+        "profit_factor": 0.42,
+        "per_trade_sharpe": -0.27,
+        "sharpe_estimate": -0.27
+      },
+      "updated_params_snapshot": {
+        "position_size_multiplier": 0.5,
+        "confidence_buy_threshold": 0.7,
+        "trailing_stop_atr_mult": 1.5
+      }
+    },
+    "insights": [
+      "Bucket 'momentum' underperforming severely \u2014 consider reducing allocation",
+      "Bucket 'unknown' underperforming severely \u2014 consider reducing allocation",
+      "Bucket 'aggressive_growth' underperforming severely \u2014 consider reducing allocation"
+    ]
+  }
+]
