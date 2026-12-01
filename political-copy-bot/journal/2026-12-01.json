@@ -1,0 +1,31 @@
+[
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T14:41:45.726876",
+    "account_snapshot": {
+      "equity": "103353.02",
+      "cash": "10726.46",
+      "portfolio_value": "103353.02"
+    },
+    "trades_executed": [
+      {
+        "symbol": "HD",
+        "side": "sell",
+        "qty": 1,
+        "status": "exit_marker",
+        "limit_price": 354.29,
+        "fill_price": 355.51,
+        "lots_closed_qty": 1.0,
+        "client_order_id": "p2csae451213-20261201-HD-sell",
+        "order_id": "165e616c-ff3e-40e6-8d7b-fb7de2c9df73",
+        "order_status": "pending_new",
+        "politician": "David Taylor",
+        "source": "backup",
+        "reason": "Copying David Taylor SELL of Home Depot, Inc",
+        "timestamp": "2026-12-01T14:41:44.185095",
+        "date": "2026-12-01"
+      }
+    ],
+    "trades_count": 1
+  }
+]

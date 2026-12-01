@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T14:41:25.121024+00:00",
+  "timestamp": "2026-12-01T14:40:35.528966+00:00",
   "market_regime": "CORRECTION",
   "regime_modifiers": {
     "equity_mult": 0.7,
@@ -198,7 +198,7 @@
     }
   ],
   "adaptive_params": {
-    "win_rate_30d": 0.5,
+    "win_rate_30d": 0.667,
     "position_size_multiplier": 0.5,
     "rsi_overbought": 75
   },
@@ -207,7 +207,7 @@
       "symbol": "AAPL",
       "instrument_type": "stock",
       "signal": "HOLD",
-      "score": 0.625,
+      "score": 0.656,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Positive composite momentum (1M:3.7% 3M:13.0% 6M:16.4%)",
@@ -248,7 +248,7 @@
       "symbol": "GLD",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.6,
+      "score": -0.63,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-6.7% 3M:-15.1% 6M:-15.6%)",
@@ -287,7 +287,7 @@
       "symbol": "NVDA",
       "instrument_type": "stock",
       "signal": "SHORT",
-      "score": -0.6,
+      "score": -0.63,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-28.2% 3M:-28.3% 6M:-30.4%)",
@@ -326,7 +326,7 @@
       "symbol": "QQQ",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.6,
+      "score": -0.63,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-8.5% 3M:-7.6% 6M:-7.9%)",
@@ -365,7 +365,7 @@
       "symbol": "XLK",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.6,
+      "score": -0.63,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-12.0% 3M:-10.8% 6M:-7.8%)",
@@ -404,7 +404,7 @@
       "symbol": "XLV",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": 0.555,
+      "score": 0.583,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Positive composite momentum (1M:3.0% 3M:7.5% 6M:25.9%)",
@@ -444,7 +444,7 @@
       "symbol": "TLT",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.55,
+      "score": -0.578,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-0.7% 3M:-3.4% 6M:-5.2%)",
@@ -482,7 +482,7 @@
       "symbol": "XLI",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.55,
+      "score": -0.578,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-1.2% 3M:-8.4% 6M:-3.5%)",
@@ -520,7 +520,7 @@
       "symbol": "XLF",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": 0.52,
+      "score": 0.546,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Positive composite momentum (1M:2.4% 3M:0.2% 6M:10.5%)",
@@ -559,7 +559,7 @@
       "symbol": "GOOGL",
       "instrument_type": "stock",
       "signal": "SHORT",
-      "score": -0.5,
+      "score": -0.525,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-17.7% 3M:-17.8% 6M:-28.0%)",
@@ -597,7 +597,7 @@
       "symbol": "IWM",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.5,
+      "score": -0.525,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-2.4% 3M:-9.6% 6M:-3.9%)",
@@ -636,7 +636,7 @@
       "symbol": "DIA",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.36,
+      "score": -0.378,
       "reasons": [
         "Downtrend: price below both MAs",
         "Negative composite momentum (1M:-3.3% 3M:-3.8% 6M:1.4%)",
@@ -675,7 +675,7 @@
       "symbol": "XLY",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": 0.357,
+      "score": 0.375,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Positive composite momentum (1M:1.4% 3M:0.4% 6M:-0.7%)",
@@ -714,7 +714,7 @@
       "symbol": "SPY",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.25,
+      "score": -0.263,
       "reasons": [
         "Mixed trend",
         "Negative composite momentum (1M:-4.8% 3M:-4.0% 6M:-1.2%)",
@@ -752,7 +752,7 @@
       "symbol": "TSLA",
       "instrument_type": "stock",
       "signal": "HOLD",
-      "score": 0.247,
+      "score": 0.259,
       "reasons": [
         "Mixed trend",
         "Positive composite momentum (1M:1.7% 3M:10.1% 6M:-8.9%)",
@@ -791,7 +791,7 @@
       "symbol": "AMZN",
       "instrument_type": "stock",
       "signal": "HOLD",
-      "score": 0.21,
+      "score": 0.221,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Negative composite momentum (1M:-1.8% 3M:-0.9% 6M:-2.7%)",
@@ -831,7 +831,7 @@
       "symbol": "MSFT",
       "instrument_type": "stock",
       "signal": "HOLD",
-      "score": 0.198,
+      "score": 0.208,
       "reasons": [
         "Mixed trend",
         "Positive composite momentum (1M:-4.8% 3M:5.2% 6M:20.2%)",
@@ -869,47 +869,10 @@
       }
     },
     {
-      "symbol": "META",
-      "instrument_type": "stock",
-      "signal": "HOLD",
-      "score": -0.11,
-      "reasons": [
-        "Downtrend: price below both MAs",
-        "Positive composite momentum (1M:-10.9% 3M:13.4% 6M:2.3%)",
-        "RSI in buy zone (42)"
-      ],
-      "indicators": {
-        "price": 618.87,
-        "ma_fast": 680.1065,
-        "ma_slow": 629.8791,
-        "rsi14": 42.04,
-        "atr14": 22.0686,
-        "atr_pct": 3.57,
-        "momentum_1m": -10.86,
-        "momentum_3m": 13.38,
-        "momentum_6m": 2.28,
-        "macd": -14.6372,
-        "macd_signal": -16.5402,
-        "macd_histogram": 1.9029,
-        "bb_lower": 589.5045,
-        "bb_upper": 669.1795,
-        "volume_trend_pct": 18.98,
-        "avg_volume_20d": 23374308.0,
-        "rs_rank": 6,
-        "rs_percentile": 75.0
-      },
-      "risk_management": {
-        "suggested_position_pct": 9.35,
-        "stop_loss": null,
-        "take_profit": null,
-        "trailing_stop_pct": null
-      }
-    },
-    {
       "symbol": "XLE",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.11,
+      "score": -0.116,
       "reasons": [
         "Mixed trend",
         "Negative composite momentum (1M:-6.8% 3M:-0.6% 6M:6.0%)",
@@ -944,10 +907,47 @@
       }
     },
     {
+      "symbol": "META",
+      "instrument_type": "stock",
+      "signal": "HOLD",
+      "score": -0.115,
+      "reasons": [
+        "Downtrend: price below both MAs",
+        "Positive composite momentum (1M:-10.9% 3M:13.4% 6M:2.3%)",
+        "RSI in buy zone (42)"
+      ],
+      "indicators": {
+        "price": 618.87,
+        "ma_fast": 680.1065,
+        "ma_slow": 629.8791,
+        "rsi14": 42.04,
+        "atr14": 22.0686,
+        "atr_pct": 3.57,
+        "momentum_1m": -10.86,
+        "momentum_3m": 13.38,
+        "momentum_6m": 2.28,
+        "macd": -14.6372,
+        "macd_signal": -16.5402,
+        "macd_histogram": 1.9029,
+        "bb_lower": 589.5045,
+        "bb_upper": 669.1795,
+        "volume_trend_pct": 18.98,
+        "avg_volume_20d": 23374308.0,
+        "rs_rank": 6,
+        "rs_percentile": 75.0
+      },
+      "risk_management": {
+        "suggested_position_pct": 9.35,
+        "stop_loss": null,
+        "take_profit": null,
+        "trailing_stop_pct": null
+      }
+    },
+    {
       "symbol": "SHY",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": -0.09,
+      "score": -0.095,
       "reasons": [
         "Mixed trend",
         "Negative composite momentum (1M:0.0% 3M:-0.9% 6M:-1.0%)",
@@ -985,7 +985,7 @@
       "symbol": "BIL",
       "instrument_type": "etf",
       "signal": "HOLD",
-      "score": 0.07,
+      "score": 0.073,
       "reasons": [
         "Uptrend: price above MA50 & MA200",
         "Negative composite momentum (1M:-0.0% 3M:-0.0% 6M:-0.0%)",

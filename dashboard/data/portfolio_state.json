@@ -1,14 +1,9 @@
 {
-  "equity": 91396.61,
+  "equity": 91939.56,
   "starting_equity": 100000.0,
   "day_start_equity": 91396.61,
   "week_start_equity": 91028.58,
   "positions": {
-    "AMAT": {
-      "qty": 17,
-      "avg_price": 377.11,
-      "bucket": "unknown"
-    },
     "DE": {
       "qty": 10,
       "avg_price": 636.29,
@@ -28,28 +23,23 @@
       "qty": 24,
       "avg_price": 178.82,
       "bucket": "unknown"
-    },
-    "SLB": {
-      "qty": 118,
-      "avg_price": 45.725763,
-      "bucket": "unknown"
     }
   },
-  "trades_today": 0,
-  "total_exposure": 35612.8,
-  "long_market_value": 35612.8,
+  "trades_today": 3,
+  "total_exposure": 24531.93,
+  "long_market_value": 24531.93,
   "short_exposure": 0,
   "crypto_exposure": 0,
   "gross_exposure_pct": 86.26,
-  "cash": 55783.81,
-  "day_pnl": 0.0,
-  "day_pnl_pct": 0.0,
-  "week_pnl": 368.03,
-  "week_pnl_pct": 0.004043,
+  "cash": 67407.63,
+  "day_pnl": 542.95,
+  "day_pnl_pct": 0.005941,
+  "week_pnl": 910.98,
+  "week_pnl_pct": 0.010008,
   "halted": false,
   "halt_reason": null,
   "halt_until": null,
-  "last_updated": "2026-12-01T09:23:11.773882+00:00",
+  "last_updated": "2026-12-01T14:41:03.358026+00:00",
   "week_start_iso_week": "2026-W49",
   "halt_clears_consumed": [
     "set_at=|reason=Kill switch: 73.94% drawdown|changed_at=2026-10-23"
