@@ -2,8 +2,8 @@
   "last_rebalance_month": "2026-07",
   "rebalance_incomplete": true,
   "activated_at": "2026-07-06T14:28:59.013337+00:00",
-  "rebalance_count": 28,
-  "as_of": "2026-12-01T14:41:03.219218+00:00",
+  "rebalance_count": 29,
+  "as_of": "2026-12-02T14:38:09.278829+00:00",
   "targets": {
     "MU": 0.0692,
     "MPC": 0.0692,
@@ -21,19 +21,10 @@
   },
   "targets_month": "2026-12",
   "targets_frozen_at": "2026-12-01T14:41:03.219218+00:00",
-  "orders_placed": 3,
-  "orders_confirmed": 2,
+  "orders_placed": 0,
+  "orders_confirmed": 0,
   "orders_deferred": [],
-  "orders_pending": [
-    {
-      "symbol": "DE",
-      "side": "sell",
-      "order_id": "da1f2ce2-cea7-4a04-b4fb-155fefe01b67",
-      "status": "new",
-      "filled_qty": 0.0,
-      "qty": 10
-    }
-  ],
+  "orders_pending": [],
   "entries_allowed": false,
   "universe_size": 115,
   "vol_scale": 1.0,

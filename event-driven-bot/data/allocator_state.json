@@ -3,7 +3,7 @@
   "strategy_tag": "crisis_core_v1_scaled",
   "mode": "paper_forward_test",
   "note": "FORWARD TEST of a strategy that FAILED its backtest promotion gate (DD 14.8% > 12%, DSR 0.90 < 0.95) \u2014 paper only, not a promotion",
-  "last_rebalance_month": "2026-11",
+  "last_rebalance_month": "2026-12",
   "targets_month": "2026-12",
   "targets_frozen_at": "2026-11-30",
   "targets": {
@@ -17,8 +17,8 @@
     "IEF": 0.076,
     "BIL": 0.0586666667
   },
-  "last_run_at": "2026-12-01T14:41:06.536031+00:00",
-  "last_trade_session": "2026-12-01",
+  "last_run_at": "2026-12-02T14:38:10.782748+00:00",
+  "last_trade_session": "2026-12-02",
   "orders": {
     "p3alloc-20261023-CTA-buy": {
       "client_order_id": "p3alloc-20261023-CTA-buy",
@@ -352,6 +352,25 @@
       "filled_avg_price": 91.39,
       "filled_at": "2026-12-01T14:41:38.342394073Z",
       "pending": false
+    },
+    "p3alloc-20261202-CTA-sell": {
+      "client_order_id": "p3alloc-20261202-CTA-sell",
+      "symbol": "CTA",
+      "side": "sell",
+      "qty": 1.0,
+      "limit_price": 26.63,
+      "ref_price": 26.68,
+      "session": "2026-12-02",
+      "submitted_at": "2026-12-02T14:38:10.782748+00:00",
+      "reason": "cap_trim",
+      "booked": true,
+      "order_id": "9fff4d92-6e77-4f2e-960b-3f32022d6923",
+      "reason_text": "crisis_core_v1 scaled target 7.60% vs allocator 7.60% (cap_trim)",
+      "status": "filled",
+      "filled_qty": 1.0,
+      "filled_avg_price": 26.7,
+      "filled_at": "2026-12-02T14:38:12.727579003Z",
+      "pending": false
     }
   },
   "spec_weights": {
@@ -383,7 +402,7 @@
   "band": 0.01333333,
   "live_cap": 0.076,
   "hard_cap": 0.08,
-  "last_updated": "2026-12-01T14:41:39.297466+00:00",
+  "last_updated": "2026-12-02T14:38:12.873323+00:00",
   "session_targets": {
     "2026-10-23": {
       "equity": 98816.97,
@@ -1219,138 +1238,72 @@
       "deferred": [],
       "skipped_low_room": false,
       "buy_cutoff": false
+    },
+    "2026-12-02": {
+      "equity": 97582.75,
+      "targets": {
+        "SPY": 0.076,
+        "QQQ": 0.076,
+        "IWM": 0.076,
+        "EFA": 0.076,
+        "DBMF": 0.076,
+        "KMLM": 0.076,
+        "CTA": 0.076,
+        "IEF": 0.076,
+        "BIL": 0.0586666667
+      },
+      "targets_constrained": {
+        "SPY": 0.076,
+        "QQQ": 0.076,
+        "IWM": 0.076,
+        "EFA": 0.076,
+        "DBMF": 0.076,
+        "KMLM": 0.076,
+        "CTA": 0.076,
+        "IEF": 0.076,
+        "BIL": 0.05866667
+      },
+      "cap_shortfall_pct": 0.0,
+      "room_factor": 1.0,
+      "buys_blocked": null,
+      "deferred": [],
+      "skipped_low_room": false,
+      "buy_cutoff": false
     }
   },
   "targets_constrained": {
-    "SPY": 0.06832095,
-    "QQQ": 0.06906741,
-    "IWM": 0.07302868,
-    "EFA": 0.07482074,
-    "DBMF": 0.07553176,
-    "KMLM": 0.07482461,
-    "CTA": 0.07523994,
-    "IEF": 0.0749139,
-    "BIL": 0.05772493
+    "SPY": 0.076,
+    "QQQ": 0.076,
+    "IWM": 0.076,
+    "EFA": 0.076,
+    "DBMF": 0.076,
+    "KMLM": 0.076,
+    "CTA": 0.076,
+    "IEF": 0.076,
+    "BIL": 0.05866667
   },
-  "cap_shortfall_pct": 2.3194,
+  "cap_shortfall_pct": 0.0,
   "last_run": {
-    "at": "2026-12-01T14:41:06.536031+00:00",
+    "at": "2026-12-02T14:38:10.782748+00:00",
     "orders": [
       {
-        "client_order_id": "p3alloc-20261201-SPY-buy",
-        "symbol": "SPY",
-        "side": "buy",
-        "qty": 3.0,
-        "limit_price": 736.81,
-        "status": "filled",
-        "filled_qty": 3.0,
-        "filled_avg_price": 735.026667,
-        "order_id": "cc06fd27-cade-4cc3-b696-6bc4052da545"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-QQQ-buy",
-        "symbol": "QQQ",
-        "side": "buy",
-        "qty": 3.0,
-        "limit_price": 662.15,
-        "status": "filled",
-        "filled_qty": 3.0,
-        "filled_avg_price": 660.316667,
-        "order_id": "eccb83d0-02f1-4798-b39a-f35a033d3a98"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-CTA-buy",
+        "client_order_id": "p3alloc-20261202-CTA-sell",
         "symbol": "CTA",
-        "side": "buy",
-        "qty": 99.0,
-        "limit_price": 26.26,
+        "side": "sell",
+        "qty": 1.0,
+        "limit_price": 26.63,
         "status": "filled",
-        "filled_qty": 99.0,
-        "filled_avg_price": 26.170101,
-        "order_id": "3879646d-7a10-447c-9e13-e4cc9d2fd536"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-KMLM-buy",
-        "symbol": "KMLM",
-        "side": "buy",
-        "qty": 71.0,
-        "limit_price": 29.47,
-        "status": "filled",
-        "filled_qty": 71.0,
-        "filled_avg_price": 29.394085,
-        "order_id": "33ccd7c2-af82-4527-b087-aed34e5fb302"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-IWM-buy",
-        "symbol": "IWM",
-        "side": "buy",
-        "qty": 6.0,
-        "limit_price": 274.85,
-        "status": "filled",
-        "filled_qty": 6.0,
-        "filled_avg_price": 274.23,
-        "order_id": "bcc85bba-20ee-4ceb-a75e-017780a2232e"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-EFA-buy",
-        "symbol": "EFA",
-        "side": "buy",
-        "qty": 18.0,
-        "limit_price": 101.18,
-        "status": "filled",
-        "filled_qty": 18.0,
-        "filled_avg_price": 100.95,
-        "order_id": "a2c32777-0f7d-44ce-a8b6-e8905e0e6870"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-DBMF-buy",
-        "symbol": "DBMF",
-        "side": "buy",
-        "qty": 60.0,
-        "limit_price": 32.08,
-        "status": "filled",
-        "filled_qty": 60.0,
-        "filled_avg_price": 31.99,
-        "order_id": "9ac26da9-2204-432a-b2b7-748255f1dc1b"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-IEF-buy",
-        "symbol": "IEF",
-        "side": "buy",
-        "qty": 19.0,
-        "limit_price": 91.24,
-        "status": "filled",
-        "filled_qty": 19.0,
-        "filled_avg_price": 91.01,
-        "order_id": "31eca246-8b8e-4502-9c33-ecc766588887"
-      },
-      {
-        "client_order_id": "p3alloc-20261201-BIL-buy",
-        "symbol": "BIL",
-        "side": "buy",
-        "qty": 15.0,
-        "limit_price": 91.62,
-        "status": "filled",
-        "filled_qty": 15.0,
-        "filled_avg_price": 91.39,
-        "order_id": "d51670f8-07e0-4184-a319-515a73ed3974"
+        "filled_qty": 1.0,
+        "filled_avg_price": 26.7,
+        "order_id": "9fff4d92-6e77-4f2e-960b-3f32022d6923"
       }
     ],
     "skips": [],
     "deferred": [],
     "clipped": [],
-    "room": {
-      "cash": 38614.65,
-      "working_buy_notional": 0.0,
-      "gross_mv": 58428.98,
-      "cash_room": 38129.43,
-      "gross_room": 19206.64,
-      "room": 19206.64,
-      "factor": 0.985291
-    },
-    "cap_shortfall_pct": 2.3194,
-    "status": "month_in_progress",
-    "session": "2026-12-01",
+    "cap_shortfall_pct": 0.0,
+    "status": "month_complete",
+    "session": "2026-12-02",
     "buys_blocked": null
   },
   "amendments": [
