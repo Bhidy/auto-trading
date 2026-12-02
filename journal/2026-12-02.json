@@ -1,0 +1,84 @@
+[
+  {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T16:09:59.294422+00:00",
+    "mode": "end-of-day",
+    "account": {
+      "equity": 92023.16,
+      "cash": 73933.24,
+      "portfolio_value": 92023.16,
+      "daily_pnl": 626.5500000000029,
+      "daily_pnl_pct": 0.686
+    },
+    "positions": [
+      {
+        "symbol": "MPC",
+        "qty": "15",
+        "market_value": "5747.25",
+        "unrealized_pl": "1673.295",
+        "unrealized_plpc": "0.41073"
+      },
+      {
+        "symbol": "MRK",
+        "qty": "43",
+        "market_value": "6250.265",
+        "unrealized_pl": "46.284985",
+        "unrealized_plpc": "0.00746"
+      },
+      {
+        "symbol": "PSX",
+        "qty": "24",
+        "market_value": "6092.4",
+        "unrealized_pl": "1800.72",
+        "unrealized_plpc": "0.41958"
+      }
+    ],
+    "learning": {
+      "metrics_7d": {
+        "total_trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate": 0.667,
+        "avg_pnl_pct": 0.43,
+        "avg_win_pct": 6.33,
+        "avg_loss_pct": -11.35,
+        "win_loss_ratio": 0.56,
+        "max_win_pct": 10.09,
+        "max_loss_pct": -11.35,
+        "expectancy": -6.71,
+        "total_pnl": -20.12,
+        "partial_trims_excluded": 0,
+        "profit_factor": 0.97,
+        "per_trade_sharpe": 0.04,
+        "sharpe_estimate": 0.04
+      },
+      "metrics_30d": {
+        "total_trades": 4,
+        "wins": 2,
+        "losses": 2,
+        "win_rate": 0.5,
+        "avg_pnl_pct": -5.84,
+        "avg_win_pct": 6.33,
+        "avg_loss_pct": -18.0,
+        "win_loss_ratio": 0.35,
+        "max_win_pct": 10.09,
+        "max_loss_pct": -24.65,
+        "expectancy": -419.1,
+        "total_pnl": -1653.19,
+        "partial_trims_excluded": 2,
+        "profit_factor": 0.31,
+        "per_trade_sharpe": -0.38,
+        "sharpe_estimate": -0.38
+      },
+      "updated_params_snapshot": {
+        "position_size_multiplier": 0.5,
+        "confidence_buy_threshold": 0.7,
+        "trailing_stop_atr_mult": 1.5
+      }
+    },
+    "insights": [
+      "Bucket 'unknown' underperforming severely \u2014 consider reducing allocation",
+      "Bucket 'aggressive_growth' underperforming severely \u2014 consider reducing allocation"
+    ]
+  }
+]

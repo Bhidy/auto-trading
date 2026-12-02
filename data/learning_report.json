@@ -1,65 +1,65 @@
 {
-  "timestamp": "2026-12-01T09:23:11.379652+00:00",
+  "timestamp": "2026-12-02T16:09:59.293926+00:00",
   "overall": {
-    "total_trades": 90,
-    "wins": 30,
-    "losses": 60,
-    "win_rate": 0.333,
-    "avg_pnl_pct": -2.57,
-    "avg_win_pct": 1.92,
-    "avg_loss_pct": -4.82,
-    "win_loss_ratio": 0.4,
-    "max_win_pct": 8.47,
+    "total_trades": 93,
+    "wins": 32,
+    "losses": 61,
+    "win_rate": 0.344,
+    "avg_pnl_pct": -2.48,
+    "avg_win_pct": 2.2,
+    "avg_loss_pct": -4.93,
+    "win_loss_ratio": 0.45,
+    "max_win_pct": 10.09,
     "max_loss_pct": -30.65,
-    "expectancy": -140.23,
-    "total_pnl": -11060.52,
+    "expectancy": -135.92,
+    "total_pnl": -11080.64,
     "partial_trims_excluded": 8,
-    "profit_factor": 0.32,
-    "per_trade_sharpe": -0.42,
-    "sharpe_estimate": -0.42
+    "profit_factor": 0.35,
+    "per_trade_sharpe": -0.4,
+    "sharpe_estimate": -0.4
   },
   "last_7_days": {
-    "total_trades": 1,
-    "wins": 0,
-    "losses": 1,
-    "win_rate": 0.0,
-    "avg_pnl_pct": -24.65,
-    "avg_win_pct": 0,
-    "avg_loss_pct": -24.65,
-    "win_loss_ratio": 0.0,
-    "max_win_pct": -24.65,
-    "max_loss_pct": -24.65,
-    "expectancy": -1656.28,
-    "total_pnl": -1656.28,
-    "partial_trims_excluded": 1,
-    "profit_factor": 0.0,
-    "per_trade_sharpe": 0,
-    "sharpe_estimate": 0
-  },
-  "last_30_days": {
     "total_trades": 3,
     "wins": 2,
     "losses": 1,
     "win_rate": 0.667,
-    "avg_pnl_pct": -4.75,
-    "avg_win_pct": 5.2,
-    "avg_loss_pct": -24.65,
-    "win_loss_ratio": 0.21,
-    "max_win_pct": 8.47,
+    "avg_pnl_pct": 0.43,
+    "avg_win_pct": 6.33,
+    "avg_loss_pct": -11.35,
+    "win_loss_ratio": 0.56,
+    "max_win_pct": 10.09,
+    "max_loss_pct": -11.35,
+    "expectancy": -6.71,
+    "total_pnl": -20.12,
+    "partial_trims_excluded": 0,
+    "profit_factor": 0.97,
+    "per_trade_sharpe": 0.04,
+    "sharpe_estimate": 0.04
+  },
+  "last_30_days": {
+    "total_trades": 4,
+    "wins": 2,
+    "losses": 2,
+    "win_rate": 0.5,
+    "avg_pnl_pct": -5.84,
+    "avg_win_pct": 6.33,
+    "avg_loss_pct": -18.0,
+    "win_loss_ratio": 0.35,
+    "max_win_pct": 10.09,
     "max_loss_pct": -24.65,
-    "expectancy": -328.75,
-    "total_pnl": -963.05,
+    "expectancy": -419.1,
+    "total_pnl": -1653.19,
     "partial_trims_excluded": 2,
-    "profit_factor": 0.42,
-    "per_trade_sharpe": -0.27,
-    "sharpe_estimate": -0.27
+    "profit_factor": 0.31,
+    "per_trade_sharpe": -0.38,
+    "sharpe_estimate": -0.38
   },
   "by_bucket": {
     "momentum": {
-      "trades": 7,
-      "win_rate": 0.286,
-      "total_pnl": -5594.83,
-      "avg_pnl_pct": -13.75
+      "trades": 10,
+      "win_rate": 0.4,
+      "total_pnl": -5614.95,
+      "avg_pnl_pct": -9.49
     },
     "unknown": {
       "trades": 10,
@@ -207,11 +207,23 @@
       "total_pnl": -1509.15,
       "avg_pnl_pct": -30.65
     },
+    "AMAT": {
+      "trades": 1,
+      "win_rate": 0.0,
+      "total_pnl": -727.33,
+      "avg_pnl_pct": -11.35
+    },
     "MU": {
       "trades": 1,
       "win_rate": 0.0,
       "total_pnl": -370.73,
       "avg_pnl_pct": -7.44
+    },
+    "SLB": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "total_pnl": 544.29,
+      "avg_pnl_pct": 10.09
     },
     "QQQ": {
       "trades": 8,
@@ -255,6 +267,12 @@
       "total_pnl": 458.41,
       "avg_pnl_pct": 3.72
     },
+    "DE": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "total_pnl": 162.92,
+      "avg_pnl_pct": 2.56
+    },
     "LRCX": {
       "trades": 1,
       "win_rate": 0.0,
@@ -269,7 +287,6 @@
     }
   },
   "insights": [
-    "Bucket 'momentum' underperforming severely \u2014 consider reducing allocation",
     "Bucket 'unknown' underperforming severely \u2014 consider reducing allocation",
     "Bucket 'aggressive_growth' underperforming severely \u2014 consider reducing allocation"
   ]
