@@ -1,5 +1,5 @@
 {
-  "equity": 91784.63,
+  "equity": 91756.94,
   "starting_equity": 100000.0,
   "day_start_equity": 91783.77,
   "week_start_equity": 91028.58,
@@ -21,20 +21,20 @@
     }
   },
   "trades_today": 0,
-  "total_exposure": 17851.39,
-  "long_market_value": 17851.39,
+  "total_exposure": 17823.7,
+  "long_market_value": 17823.7,
   "short_exposure": 0,
   "crypto_exposure": 0,
   "gross_exposure_pct": 86.26,
   "cash": 73933.24,
-  "day_pnl": 0.86,
-  "day_pnl_pct": 9e-06,
-  "week_pnl": 756.05,
-  "week_pnl_pct": 0.008306,
+  "day_pnl": -26.83,
+  "day_pnl_pct": -0.000292,
+  "week_pnl": 728.36,
+  "week_pnl_pct": 0.008001,
   "halted": false,
   "halt_reason": null,
   "halt_until": null,
-  "last_updated": "2026-12-03T20:33:02.327031+00:00",
+  "last_updated": "2026-12-03T20:39:40.077626+00:00",
   "week_start_iso_week": "2026-W49",
   "halt_clears_consumed": [
     "set_at=|reason=Kill switch: 73.94% drawdown|changed_at=2026-10-23"
@@ -80,7 +80,7 @@
   "halt_verified": null,
   "halt_unverified_reason": null,
   "current_regime": "STRONG_BEAR",
-  "current_regime_at": "2026-12-03T20:28:51.922175+00:00",
+  "current_regime_at": "2026-12-03T20:39:39.985290+00:00",
   "current_regime_modifiers": {
     "equity_mult": 0.3,
     "defensive_mult": 1.8,
