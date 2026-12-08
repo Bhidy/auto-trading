@@ -133,5 +133,140 @@
       }
     ],
     "trades": []
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T06:52:46.113904+00:00",
+    "audit": {
+      "equity": 96842.44,
+      "cash": 21318.82,
+      "daily_pnl": -267.96,
+      "daily_pnl_pct": -0.276,
+      "day_start_equity": 97110.4,
+      "total_open_exposure": 75523.62,
+      "exposure_pct": 78.0,
+      "position_count": 11,
+      "trades_today": 0,
+      "closed_today": 0,
+      "win_rate_today": 0,
+      "sector_exposure": {
+        "Tech": 8416.15,
+        "Unknown": 61106.39,
+        "Consumer": 6001.08
+      }
+    },
+    "positions": [
+      {
+        "symbol": "ANET",
+        "qty": "43",
+        "entry": "171.34",
+        "current": "195.7244",
+        "market_value": "8416.1492",
+        "unrealized_pl": "1048.5292",
+        "pnl_pct": 14.23,
+        "sector": "Tech"
+      },
+      {
+        "symbol": "BIL",
+        "qty": "61",
+        "entry": "91.578525",
+        "current": "91.46",
+        "market_value": "5579.06",
+        "unrealized_pl": "-7.230025",
+        "pnl_pct": -0.13,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "CTA",
+        "qty": "277",
+        "entry": "28.991047",
+        "current": "24.95",
+        "market_value": "6911.15",
+        "unrealized_pl": "-1119.370019",
+        "pnl_pct": -13.94,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "DBMF",
+        "qty": "228",
+        "entry": "32.468947",
+        "current": "31.63",
+        "market_value": "7211.64",
+        "unrealized_pl": "-191.279916",
+        "pnl_pct": -2.58,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "DG",
+        "qty": "43",
+        "entry": "127.36",
+        "current": "139.56",
+        "market_value": "6001.08",
+        "unrealized_pl": "524.6",
+        "pnl_pct": 9.58,
+        "sector": "Consumer"
+      },
+      {
+        "symbol": "EFA",
+        "qty": "71",
+        "entry": "101.99507",
+        "current": "101.52",
+        "market_value": "7207.92",
+        "unrealized_pl": "-33.72997",
+        "pnl_pct": -0.47,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "IEF",
+        "qty": "79",
+        "entry": "91.063165",
+        "current": "91.166",
+        "market_value": "7202.114",
+        "unrealized_pl": "8.123965",
+        "pnl_pct": 0.11,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "IWM",
+        "qty": "25",
+        "entry": "274.192",
+        "current": "272.09",
+        "market_value": "6802.25",
+        "unrealized_pl": "-52.55",
+        "pnl_pct": -0.77,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "KMLM",
+        "qty": "248",
+        "entry": "30.433185",
+        "current": "28.97",
+        "market_value": "7184.56",
+        "unrealized_pl": "-362.86988",
+        "pnl_pct": -4.81,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "QQQ",
+        "qty": "10",
+        "entry": "692.008",
+        "current": "649.26",
+        "market_value": "6492.6",
+        "unrealized_pl": "-427.48",
+        "pnl_pct": -6.18,
+        "sector": "Unknown"
+      },
+      {
+        "symbol": "SPY",
+        "qty": "9",
+        "entry": "751.937778",
+        "current": "723.9",
+        "market_value": "6515.1",
+        "unrealized_pl": "-252.340002",
+        "pnl_pct": -3.73,
+        "sector": "Unknown"
+      }
+    ],
+    "trades": []
   }
 ]
