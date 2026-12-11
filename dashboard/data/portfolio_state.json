@@ -1,7 +1,7 @@
 {
-  "equity": 91312.07,
+  "equity": 90980.25,
   "starting_equity": 100000.0,
-  "day_start_equity": 91597.59,
+  "day_start_equity": 90980.25,
   "week_start_equity": 91862.52,
   "positions": {
     "MPC": {
@@ -21,20 +21,20 @@
     }
   },
   "trades_today": 0,
-  "total_exposure": 17378.83,
-  "long_market_value": 17378.83,
+  "total_exposure": 17047.010000000002,
+  "long_market_value": 17047.010000000002,
   "short_exposure": 0,
   "crypto_exposure": 0,
   "gross_exposure_pct": 86.26,
   "cash": 73933.24,
-  "day_pnl": -285.52,
-  "day_pnl_pct": -0.003117,
-  "week_pnl": -550.45,
-  "week_pnl_pct": -0.005992,
+  "day_pnl": 0.0,
+  "day_pnl_pct": 0.0,
+  "week_pnl": -882.27,
+  "week_pnl_pct": -0.009604,
   "halted": false,
   "halt_reason": null,
   "halt_until": null,
-  "last_updated": "2026-12-10T14:40:37.542056+00:00",
+  "last_updated": "2026-12-11T10:16:28.588559+00:00",
   "week_start_iso_week": "2026-W50",
   "halt_clears_consumed": [
     "set_at=|reason=Kill switch: 73.94% drawdown|changed_at=2026-10-23"
@@ -89,16 +89,16 @@
   "morning_regime": "STRONG_BEAR",
   "regime_deteriorated_intraday": false,
   "eod_settlement": {
-    "at": "2026-12-10T08:50:21.272043+00:00",
+    "at": "2026-12-11T10:16:27.959916+00:00",
     "pending_exits": 0,
     "pending_entries": 0,
     "unmatched_exits": 0,
     "error": null
   },
-  "last_close_equity": 91597.59,
-  "last_close_session_date": "2026-12-10",
-  "last_eod_session_date": "2026-12-10",
-  "last_eod_completed_at": "2026-12-10T08:50:21.745093+00:00",
+  "last_close_equity": 90980.25,
+  "last_close_session_date": "2026-12-11",
+  "last_eod_session_date": "2026-12-11",
+  "last_eod_completed_at": "2026-12-11T10:16:28.356441+00:00",
   "week_start_set_at": "2026-12-07T14:40:35.800886+00:00",
   "week_start_source": "prior close 2026-12-04"
 }
