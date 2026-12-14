@@ -1,0 +1,31 @@
+[
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T14:41:55.070067",
+    "account_snapshot": {
+      "equity": "100422.28",
+      "cash": "15433.12",
+      "portfolio_value": "100422.28"
+    },
+    "trades_executed": [
+      {
+        "symbol": "T",
+        "side": "sell",
+        "qty": 209,
+        "status": "exit_marker",
+        "limit_price": 22.49,
+        "fill_price": 22.52,
+        "lots_closed_qty": 209.0,
+        "client_order_id": "p2csae451213-20261214-T-sell",
+        "order_id": "6f7b02ff-3880-4d2d-a661-54d0ce84406f",
+        "order_status": "pending_new",
+        "politician": "David Taylor",
+        "source": "backup",
+        "reason": "Copying David Taylor SELL of AT&T Inc",
+        "timestamp": "2026-12-14T14:41:52.474871",
+        "date": "2026-12-14"
+      }
+    ],
+    "trades_count": 1
+  }
+]
