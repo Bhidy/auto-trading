@@ -1,110 +1,110 @@
 {
-  "timestamp": "2026-12-17T19:10:42.774618",
+  "timestamp": "2026-12-17T19:13:27.727420",
   "account": {
-    "equity": "100529.88",
+    "equity": "100540.72",
     "cash": "15433.01",
-    "buying_power": "300003.28",
-    "portfolio_value": "100529.88",
-    "daily_pnl_pct": 1.72
+    "buying_power": "300033.63",
+    "portfolio_value": "100540.72",
+    "daily_pnl_pct": 1.73
   },
   "positions": [
     {
       "symbol": "AMGN",
       "qty": "4",
       "avg_entry": "399.92",
-      "market_value": "1879.04",
-      "unrealized_pl": "279.36",
-      "unrealized_plpc": "0.17463",
+      "market_value": "1879.64",
+      "unrealized_pl": "279.96",
+      "unrealized_plpc": "0.17501",
       "classification": "politician_alpha"
     },
     {
       "symbol": "CB",
       "qty": "2",
       "avg_entry": "329.83",
-      "market_value": "702.99",
-      "unrealized_pl": "43.33",
-      "unrealized_plpc": "0.06569",
+      "market_value": "702.455",
+      "unrealized_pl": "42.795",
+      "unrealized_plpc": "0.06487",
       "classification": "politician_alpha"
     },
     {
       "symbol": "DIA",
       "qty": "16",
       "avg_entry": "515.694375",
-      "market_value": "7818.64",
-      "unrealized_pl": "-432.47",
-      "unrealized_plpc": "-0.05241",
+      "market_value": "7820.24",
+      "unrealized_pl": "-430.87",
+      "unrealized_plpc": "-0.05222",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "HD",
       "qty": "1",
       "avg_entry": "282",
-      "market_value": "327.38",
-      "unrealized_pl": "45.38",
-      "unrealized_plpc": "0.16092",
+      "market_value": "327.435",
+      "unrealized_pl": "45.435",
+      "unrealized_plpc": "0.16112",
       "classification": "politician_alpha"
     },
     {
       "symbol": "IWM",
       "qty": "24",
       "avg_entry": "291.19",
-      "market_value": "6340.296",
-      "unrealized_pl": "-648.264",
-      "unrealized_plpc": "-0.09276",
+      "market_value": "6341.04",
+      "unrealized_pl": "-647.52",
+      "unrealized_plpc": "-0.09265",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "KO",
       "qty": "35",
       "avg_entry": "87.040571",
-      "market_value": "3247.475",
-      "unrealized_pl": "201.055015",
-      "unrealized_plpc": "0.066",
+      "market_value": "3245.55",
+      "unrealized_pl": "199.130015",
+      "unrealized_plpc": "0.06537",
       "classification": "politician_alpha"
     },
     {
       "symbol": "PLD",
       "qty": "24",
       "avg_entry": "128.38",
-      "market_value": "3084.6",
-      "unrealized_pl": "3.48",
-      "unrealized_plpc": "0.00113",
+      "market_value": "3083.76",
+      "unrealized_pl": "2.64",
+      "unrealized_plpc": "0.00086",
       "classification": "politician_alpha"
     },
     {
       "symbol": "QQQ",
       "qty": "11",
       "avg_entry": "738.419091",
-      "market_value": "7302.68",
-      "unrealized_pl": "-819.930001",
-      "unrealized_plpc": "-0.10094",
+      "market_value": "7304.77",
+      "unrealized_pl": "-817.840001",
+      "unrealized_plpc": "-0.10069",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "SPY",
       "qty": "11",
       "avg_entry": "757.252727",
-      "market_value": "7880.4",
-      "unrealized_pl": "-449.379997",
-      "unrealized_plpc": "-0.05395",
+      "market_value": "7881.72",
+      "unrealized_pl": "-448.059997",
+      "unrealized_plpc": "-0.05379",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "T",
       "qty": "210",
       "avg_entry": "21.917",
-      "market_value": "4741.779",
-      "unrealized_pl": "139.209",
-      "unrealized_plpc": "0.03025",
+      "market_value": "4740.771",
+      "unrealized_pl": "138.201",
+      "unrealized_plpc": "0.03003",
       "classification": "politician_alpha"
     },
     {
       "symbol": "XLE",
       "qty": "120",
       "avg_entry": "58.03",
-      "market_value": "7028.4",
-      "unrealized_pl": "64.8",
-      "unrealized_plpc": "0.00931",
+      "market_value": "7033.2",
+      "unrealized_pl": "69.6",
+      "unrealized_plpc": "0.00999",
       "classification": "beta_sleeve"
     },
     {
@@ -120,45 +120,45 @@
       "symbol": "XLI",
       "qty": "40",
       "avg_entry": "174.03",
-      "market_value": "6524",
-      "unrealized_pl": "-437.2",
-      "unrealized_plpc": "-0.06281",
+      "market_value": "6524.6",
+      "unrealized_pl": "-436.6",
+      "unrealized_plpc": "-0.06272",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "XLK",
       "qty": "35",
       "avg_entry": "197.174",
-      "market_value": "5757.5",
-      "unrealized_pl": "-1143.59",
-      "unrealized_plpc": "-0.16571",
+      "market_value": "5760.3",
+      "unrealized_pl": "-1140.79",
+      "unrealized_plpc": "-0.16531",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "XLV",
       "qty": "47",
       "avg_entry": "146.31",
-      "market_value": "8324.875",
-      "unrealized_pl": "1448.305",
-      "unrealized_plpc": "0.21061",
+      "market_value": "8322.76",
+      "unrealized_pl": "1446.19",
+      "unrealized_plpc": "0.21031",
       "classification": "beta_sleeve"
     },
     {
       "symbol": "XLY",
       "qty": "59",
       "avg_entry": "117.62",
-      "market_value": "6780.575",
-      "unrealized_pl": "-159.005",
-      "unrealized_plpc": "-0.02291",
+      "market_value": "6783.23",
+      "unrealized_pl": "-156.35",
+      "unrealized_plpc": "-0.02253",
       "classification": "beta_sleeve"
     }
   ],
   "capital_classification": {
-    "sleeve_beta_pct": 70.74,
-    "politician_alpha_pct": 13.91,
+    "sleeve_beta_pct": 70.75,
+    "politician_alpha_pct": 13.9,
     "cash_pct": 15.35,
-    "sleeve_beta_value": 71113.61,
-    "politician_alpha_value": 13983.26
+    "sleeve_beta_value": 71128.1,
+    "politician_alpha_value": 13979.61
   },
   "open_orders": 0,
   "total_positions": 16
