@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T23:44:33.827947+00:00",
+  "timestamp": "2026-12-18T23:51:29.280460+00:00",
   "positions_held": 10,
   "open_trades_logged": 10,
   "orphan_open_trades": [],
@@ -8,12 +8,5 @@
   "cost_basis_drift": [],
   "short_positions": [],
   "in_sync": true,
-  "reconcile_actions": [
-    {
-      "action": "close_orphan",
-      "symbol": "ANET",
-      "lots": 1,
-      "qty": 43.0
-    }
-  ]
+  "reconcile_actions": []
 }
