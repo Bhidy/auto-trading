@@ -1878,7 +1878,15 @@
       "RSI in sweet spot (63)"
     ],
     "signal_type": "BUY",
-    "status": "open"
+    "status": "closed",
+    "reconciled": true,
+    "reconcile_reason": "orphan_no_live_position",
+    "exit_timestamp": "2026-12-18T23:44:33.823861+00:00",
+    "exit_price": 220.38,
+    "exit_reason": "take_profit",
+    "pnl": 2108.45,
+    "realized_pnl": 2108.45,
+    "pnl_pct": 28.62
   },
   {
     "timestamp": "2026-07-20T14:06:52.011234+00:00",
