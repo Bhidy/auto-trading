@@ -1,10 +1,10 @@
 {
   "week": "2026-W50",
-  "timestamp": "2026-12-18T23:47:57.477188+00:00",
+  "timestamp": "2026-12-19T00:46:15.453125+00:00",
   "account": {
-    "equity": 91107.0,
+    "equity": 91106.57,
     "cash": 73933.24,
-    "portfolio_value": 91107.0
+    "portfolio_value": 91106.57
   },
   "performance": {
     "overall": {
@@ -58,23 +58,29 @@
       "sharpe_estimate": -0.38
     },
     "by_bucket": {
+      "momentum": {
+        "trades": 10,
+        "win_rate": 0.4,
+        "total_pnl": -5614.95,
+        "avg_pnl_pct": -9.49
+      },
       "core_equity": {
         "trades": 29,
         "win_rate": 0.448,
         "total_pnl": -492.47,
         "avg_pnl_pct": -0.26
       },
+      "defensive": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "total_pnl": -46.39,
+        "avg_pnl_pct": -0.23
+      },
       "aggressive_growth": {
         "trades": 23,
         "win_rate": 0.261,
         "total_pnl": -3993.87,
         "avg_pnl_pct": -2.84
-      },
-      "momentum": {
-        "trades": 10,
-        "win_rate": 0.4,
-        "total_pnl": -5614.95,
-        "avg_pnl_pct": -9.49
       },
       "unknown": {
         "trades": 10,
@@ -87,92 +93,14 @@
         "win_rate": 0.4,
         "total_pnl": -541.44,
         "avg_pnl_pct": -0.89
-      },
-      "defensive": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "total_pnl": -46.39,
-        "avg_pnl_pct": -0.23
       }
     },
     "by_symbol": {
-      "XLY": {
-        "trades": 5,
-        "win_rate": 0.2,
-        "total_pnl": -297.66,
-        "avg_pnl_pct": -1.31
-      },
-      "NVDA": {
-        "trades": 3,
-        "win_rate": 0.333,
-        "total_pnl": -753.73,
-        "avg_pnl_pct": -3.34
-      },
-      "AMAT": {
+      "TLT": {
         "trades": 1,
         "win_rate": 0.0,
-        "total_pnl": -727.33,
-        "avg_pnl_pct": -11.35
-      },
-      "LRCX": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "total_pnl": -566.24,
-        "avg_pnl_pct": -10.45
-      },
-      "MU": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "total_pnl": -370.73,
-        "avg_pnl_pct": -7.44
-      },
-      "BIL": {
-        "trades": 4,
-        "win_rate": 0.0,
-        "total_pnl": -62.59,
-        "avg_pnl_pct": -0.16
-      },
-      "XLK": {
-        "trades": 11,
-        "win_rate": 0.455,
-        "total_pnl": 15.66,
-        "avg_pnl_pct": -0.54
-      },
-      "GLD": {
-        "trades": 3,
-        "win_rate": 0.667,
-        "total_pnl": -25.34,
-        "avg_pnl_pct": 0.09
-      },
-      "IWM": {
-        "trades": 3,
-        "win_rate": 1.0,
-        "total_pnl": 458.41,
-        "avg_pnl_pct": 3.72
-      },
-      "SLB": {
-        "trades": 1,
-        "win_rate": 1.0,
-        "total_pnl": 544.29,
-        "avg_pnl_pct": 10.09
-      },
-      "AMD": {
-        "trades": 2,
-        "win_rate": 0.0,
-        "total_pnl": -2027.3,
-        "avg_pnl_pct": -15.99
-      },
-      "XLI": {
-        "trades": 3,
-        "win_rate": 0.667,
-        "total_pnl": 574.99,
-        "avg_pnl_pct": 2.18
-      },
-      "GOOGL": {
-        "trades": 6,
-        "win_rate": 0.0,
-        "total_pnl": -1684.33,
-        "avg_pnl_pct": -4.8
+        "total_pnl": -202.04,
+        "avg_pnl_pct": -1.89
       },
       "AMZN": {
         "trades": 7,
@@ -180,41 +108,17 @@
         "total_pnl": -1074.2,
         "avg_pnl_pct": -2.6
       },
+      "SPY": {
+        "trades": 7,
+        "win_rate": 0.286,
+        "total_pnl": -456.78,
+        "avg_pnl_pct": -1.44
+      },
       "JNJ": {
         "trades": 1,
         "win_rate": 1.0,
         "total_pnl": 126.56,
         "avg_pnl_pct": 1.92
-      },
-      "C": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "total_pnl": -836.52,
-        "avg_pnl_pct": -15.42
-      },
-      "MRK": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "total_pnl": -147.15,
-        "avg_pnl_pct": -2.76
-      },
-      "INTC": {
-        "trades": 2,
-        "win_rate": 0.0,
-        "total_pnl": -2380.56,
-        "avg_pnl_pct": -19.02
-      },
-      "DIA": {
-        "trades": 2,
-        "win_rate": 1.0,
-        "total_pnl": 254.47,
-        "avg_pnl_pct": 1.41
-      },
-      "SHY": {
-        "trades": 2,
-        "win_rate": 0.0,
-        "total_pnl": -24.49,
-        "avg_pnl_pct": -0.18
       },
       "MS": {
         "trades": 1,
@@ -222,35 +126,65 @@
         "total_pnl": -1.35,
         "avg_pnl_pct": -0.03
       },
-      "QQQ": {
-        "trades": 8,
-        "win_rate": 0.5,
-        "total_pnl": -480.5,
-        "avg_pnl_pct": -1.13
-      },
-      "MSFT": {
-        "trades": 1,
-        "win_rate": 1.0,
-        "total_pnl": 48.94,
-        "avg_pnl_pct": 0.79
-      },
-      "GS": {
+      "C": {
         "trades": 1,
         "win_rate": 0.0,
-        "total_pnl": -16.67,
-        "avg_pnl_pct": -0.32
+        "total_pnl": -836.52,
+        "avg_pnl_pct": -15.42
       },
-      "XLE": {
-        "trades": 4,
-        "win_rate": 0.25,
-        "total_pnl": -674.24,
-        "avg_pnl_pct": -4.03
+      "SLB": {
+        "trades": 1,
+        "win_rate": 1.0,
+        "total_pnl": 544.29,
+        "avg_pnl_pct": 10.09
       },
       "DE": {
         "trades": 1,
         "win_rate": 1.0,
         "total_pnl": 162.92,
         "avg_pnl_pct": 2.56
+      },
+      "CAT": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "total_pnl": -1509.15,
+        "avg_pnl_pct": -30.65
+      },
+      "QQQ": {
+        "trades": 8,
+        "win_rate": 0.5,
+        "total_pnl": -480.5,
+        "avg_pnl_pct": -1.13
+      },
+      "GOOGL": {
+        "trades": 6,
+        "win_rate": 0.0,
+        "total_pnl": -1684.33,
+        "avg_pnl_pct": -4.8
+      },
+      "XLY": {
+        "trades": 5,
+        "win_rate": 0.2,
+        "total_pnl": -297.66,
+        "avg_pnl_pct": -1.31
+      },
+      "MRK": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "total_pnl": -147.15,
+        "avg_pnl_pct": -2.76
+      },
+      "LRCX": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "total_pnl": -566.24,
+        "avg_pnl_pct": -10.45
+      },
+      "SHY": {
+        "trades": 2,
+        "win_rate": 0.0,
+        "total_pnl": -24.49,
+        "avg_pnl_pct": -0.18
       },
       "LLY": {
         "trades": 1,
@@ -264,11 +198,17 @@
         "total_pnl": -689.66,
         "avg_pnl_pct": -3.59
       },
-      "SPY": {
-        "trades": 7,
-        "win_rate": 0.286,
-        "total_pnl": -456.78,
-        "avg_pnl_pct": -1.44
+      "IWM": {
+        "trades": 3,
+        "win_rate": 1.0,
+        "total_pnl": 458.41,
+        "avg_pnl_pct": 3.72
+      },
+      "MSFT": {
+        "trades": 1,
+        "win_rate": 1.0,
+        "total_pnl": 48.94,
+        "avg_pnl_pct": 0.79
       },
       "AAPL": {
         "trades": 3,
@@ -276,17 +216,77 @@
         "total_pnl": -361.96,
         "avg_pnl_pct": -1.48
       },
-      "CAT": {
+      "MU": {
         "trades": 1,
         "win_rate": 0.0,
-        "total_pnl": -1509.15,
-        "avg_pnl_pct": -30.65
+        "total_pnl": -370.73,
+        "avg_pnl_pct": -7.44
       },
-      "TLT": {
+      "XLK": {
+        "trades": 11,
+        "win_rate": 0.455,
+        "total_pnl": 15.66,
+        "avg_pnl_pct": -0.54
+      },
+      "AMD": {
+        "trades": 2,
+        "win_rate": 0.0,
+        "total_pnl": -2027.3,
+        "avg_pnl_pct": -15.99
+      },
+      "XLI": {
+        "trades": 3,
+        "win_rate": 0.667,
+        "total_pnl": 574.99,
+        "avg_pnl_pct": 2.18
+      },
+      "BIL": {
+        "trades": 4,
+        "win_rate": 0.0,
+        "total_pnl": -62.59,
+        "avg_pnl_pct": -0.16
+      },
+      "XLE": {
+        "trades": 4,
+        "win_rate": 0.25,
+        "total_pnl": -674.24,
+        "avg_pnl_pct": -4.03
+      },
+      "INTC": {
+        "trades": 2,
+        "win_rate": 0.0,
+        "total_pnl": -2380.56,
+        "avg_pnl_pct": -19.02
+      },
+      "NVDA": {
+        "trades": 3,
+        "win_rate": 0.333,
+        "total_pnl": -753.73,
+        "avg_pnl_pct": -3.34
+      },
+      "AMAT": {
         "trades": 1,
         "win_rate": 0.0,
-        "total_pnl": -202.04,
-        "avg_pnl_pct": -1.89
+        "total_pnl": -727.33,
+        "avg_pnl_pct": -11.35
+      },
+      "DIA": {
+        "trades": 2,
+        "win_rate": 1.0,
+        "total_pnl": 254.47,
+        "avg_pnl_pct": 1.41
+      },
+      "GS": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "total_pnl": -16.67,
+        "avg_pnl_pct": -0.32
+      },
+      "GLD": {
+        "trades": 3,
+        "win_rate": 0.667,
+        "total_pnl": -25.34,
+        "avg_pnl_pct": 0.09
       }
     }
   },
@@ -317,7 +317,7 @@
         "current_pct": 0.0,
         "target_pct": 12.5,
         "drift_pct": 12.5,
-        "dollar_amount": 11388.38
+        "dollar_amount": 11388.32
       },
       {
         "bucket": "aggressive_growth",
@@ -325,7 +325,7 @@
         "current_pct": 0.0,
         "target_pct": 15.6,
         "drift_pct": 15.6,
-        "dollar_amount": 14235.47
+        "dollar_amount": 14235.4
       },
       {
         "bucket": "sector_momentum",
@@ -333,7 +333,7 @@
         "current_pct": 0.0,
         "target_pct": 9.4,
         "drift_pct": 9.4,
-        "dollar_amount": 8541.28
+        "dollar_amount": 8541.24
       },
       {
         "bucket": "crypto",
@@ -341,7 +341,7 @@
         "current_pct": 0.0,
         "target_pct": 12.5,
         "drift_pct": 12.5,
-        "dollar_amount": 11388.38
+        "dollar_amount": 11388.32
       },
       {
         "bucket": "penny_lab",
@@ -349,7 +349,7 @@
         "current_pct": 0.0,
         "target_pct": 6.2,
         "drift_pct": 6.2,
-        "dollar_amount": 5694.19
+        "dollar_amount": 5694.16
       },
       {
         "bucket": "defensive_cash",
@@ -357,7 +357,7 @@
         "current_pct": 0.0,
         "target_pct": 37.5,
         "drift_pct": 37.5,
-        "dollar_amount": 34165.13
+        "dollar_amount": 34164.96
       },
       {
         "bucket": "options_testing",
@@ -365,7 +365,7 @@
         "current_pct": 0.0,
         "target_pct": 6.2,
         "drift_pct": 6.2,
-        "dollar_amount": 5694.19
+        "dollar_amount": 5694.16
       }
     ],
     "hrp_advisory": {
@@ -386,9 +386,9 @@
     {
       "symbol": "MRK",
       "qty": "43",
-      "market_value": "5861.33",
-      "unrealized_pl": "-342.650015",
-      "unrealized_plpc": "-0.05523",
+      "market_value": "5860.9",
+      "unrealized_pl": "-343.080015",
+      "unrealized_plpc": "-0.0553",
       "bucket": "unknown"
     },
     {
