@@ -20,5 +20,34 @@
     },
     "trades_executed": [],
     "trades_count": 0
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T20:02:52.224837",
+    "account_snapshot": {
+      "equity": "102601.37",
+      "cash": "17022.17",
+      "portfolio_value": "102601.37"
+    },
+    "trades_executed": [
+      {
+        "symbol": "KO",
+        "side": "sell",
+        "qty": 17,
+        "status": "exit_marker",
+        "limit_price": 93.33,
+        "fill_price": 93.48,
+        "lots_closed_qty": 17.0,
+        "client_order_id": "p2csde031cf3-20261223-KO-sell",
+        "order_id": "e34885ee-c717-4cfb-b4c8-a726394b8a68",
+        "order_status": "pending_new",
+        "politician": "Kevin Hern",
+        "source": "backup",
+        "reason": "Copying Kevin Hern SELL of Coca-Cola Company",
+        "timestamp": "2026-12-23T20:02:49.588098",
+        "date": "2026-12-23"
+      }
+    ],
+    "trades_count": 1
   }
 ]
