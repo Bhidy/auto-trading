@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T03:40:17.317733+00:00",
-  "as_of_session": "2026-12-22",
+  "generated_at": "2026-12-24T02:55:36.539540+00:00",
+  "as_of_session": "2026-12-23",
   "methodology_version": "2.3.0",
   "methodology_doc": "docs/LIVE_READINESS.md \u00a72 (v2.3)",
   "thresholds": {
@@ -76,15 +76,15 @@
       "claims_edge": true,
       "window": {
         "start": "2026-07-06",
-        "end": "2026-12-22",
-        "trading_days": 120,
-        "active_trading_days": 43,
+        "end": "2026-12-23",
+        "trading_days": 121,
+        "active_trading_days": 44,
         "halted_sessions": 77,
-        "daily_returns": 119,
-        "edge_returns": 42,
-        "aligned_with_spy": 42,
+        "daily_returns": 120,
+        "edge_returns": 43,
+        "aligned_with_spy": 43,
         "missing_sessions": [
-          "2026-12-22"
+          "2026-12-23"
         ],
         "data_fault_sessions": [],
         "cash_flow_sessions": []
@@ -105,10 +105,10 @@
           "id": "track_record",
           "name": "Paper track record (trading sessions)",
           "threshold": ">= 90",
-          "value": 43,
+          "value": 44,
           "status": "insufficient",
-          "detail": "43 active sessions since the version start (120 total, 77 halted/frozen excluded)",
-          "eta_sessions": 47,
+          "detail": "44 active sessions since the version start (121 total, 77 halted/frozen excluded)",
+          "eta_sessions": 46,
           "hard": true
         },
         {
@@ -116,12 +116,12 @@
           "name": "Benchmark-relative edge (always-valid alpha bound vs SPY)",
           "threshold": "lower confidence-sequence bound on alpha > 0 (level 0.05/K), n >= 60",
           "value": {
-            "alpha_annual": -0.3193,
-            "t_hac": -1.026,
-            "dsr": 0.001,
-            "n": 42,
-            "cs_lower": -6.198,
-            "cs_upper": 5.7635
+            "alpha_annual": -0.2923,
+            "t_hac": -0.974,
+            "dsr": 0.0012,
+            "n": 43,
+            "cs_lower": -5.87,
+            "cs_upper": 5.5387
           },
           "status": "not_measured",
           "detail": "no clean sleeve series: book-level series owned by NO sleeve (ambiguous owns_book_edge) (stats shown are the book's)",
@@ -154,7 +154,7 @@
           "threshold": "<= 15%",
           "value": 0.1039,
           "status": "pass",
-          "detail": "window 9.76% over 119 sessions; whole paper period 10.39%",
+          "detail": "window 9.76% over 120 sessions; whole paper period 10.39%",
           "eta_sessions": null,
           "hard": true,
           "window_value": 0.0976,
@@ -164,13 +164,13 @@
           "id": "kill_switch_headroom",
           "name": "Kill-switch headroom",
           "threshold": ">= 6% (live kill switch - drawdown from its reference)",
-          "value": 0.0919,
+          "value": 0.0933,
           "status": "pass",
-          "detail": "18% kill switch; drawdown 8.81% from $100,000 (P1 risk_officer.drawdown_reference_equity (max(start, verified peak)))",
+          "detail": "18% kill switch; drawdown 8.67% from $100,000 (P1 risk_officer.drawdown_reference_equity (max(start, verified peak)))",
           "eta_sessions": null,
           "hard": true,
           "reference_equity": 100000.0,
-          "current_drawdown": 0.0881
+          "current_drawdown": 0.0867
         },
         {
           "id": "worst_day",
@@ -226,8 +226,8 @@
               "return": -0.0652
             },
             "bear": {
-              "sessions": 20,
-              "return": 0.0127
+              "sessions": 21,
+              "return": 0.0143
             }
           },
           "status": "pass",
@@ -271,7 +271,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -279,31 +279,31 @@
           "id": "exception_free",
           "name": "Unhandled-exception-free sessions",
           "threshold": ">= 30 consecutive sessions with zero failed runs",
-          "value": 28,
+          "value": 29,
           "status": "insufficient",
-          "detail": "28 consecutive clean sessions",
-          "eta_sessions": 2,
+          "detail": "29 consecutive clean sessions",
+          "eta_sessions": 1,
           "hard": true
         }
       ],
       "edge": {
-        "alpha": -0.31927,
-        "alpha_daily": -0.00126694,
-        "beta": 0.475,
-        "t_hac": -1.0261,
-        "ir": -2.8455,
-        "psr": 0.1214,
-        "dsr": 0.001,
+        "alpha": -0.292274,
+        "alpha_daily": -0.00115982,
+        "beta": 0.4736,
+        "t_hac": -0.9736,
+        "ir": -2.6234,
+        "psr": 0.1373,
+        "dsr": 0.0012,
         "dsr_informational": true,
-        "n": 42,
+        "n": 43,
         "trial_count": 20,
         "z_required": 3.546,
         "rf_source": "BIL daily total return",
         "status": "insufficient",
         "eta_state": "uncertain",
         "decision_rule": "confidence_sequence",
-        "cs_lower": -6.197987,
-        "cs_upper": 5.763466,
+        "cs_lower": -5.869964,
+        "cs_upper": 5.538652,
         "alpha_level": 0.008333,
         "rho": 252
       },
@@ -321,7 +321,7 @@
           "optimistic_date": null
         },
         "overall": {
-          "sessions_remaining": 47,
+          "sessions_remaining": 46,
           "projected_date": "2027-03-03",
           "label": "estimate (current alpha / trade / clean-session rates held constant)",
           "excludes_measurement_gaps": [
@@ -371,7 +371,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "lower": [
             -144.59777,
@@ -395,7 +396,8 @@
             -6.96746,
             -6.75594,
             -6.48806,
-            -6.19799
+            -6.19799,
+            -5.86996
           ],
           "upper": [
             144.95467,
@@ -419,7 +421,8 @@
             7.02104,
             6.48399,
             6.07836,
-            5.76347
+            5.76347,
+            5.53865
           ],
           "point": [
             0.17845,
@@ -443,7 +446,8 @@
             0.02679,
             -0.13598,
             -0.20485,
-            -0.21726
+            -0.21726,
+            -0.16566
           ]
         },
         "window": {
@@ -566,7 +570,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "cum_return": [
             -0.00038,
@@ -687,7 +692,8 @@
             -0.04115,
             -0.03587,
             -0.03436,
-            -0.03336
+            -0.03336,
+            -0.03187
           ],
           "drawdown": [
             -0.00038,
@@ -808,7 +814,8 @@
             -0.09343,
             -0.08843,
             -0.087,
-            -0.08606
+            -0.08606,
+            -0.08465
           ],
           "benchmark_cum": [
             0.0086,
@@ -929,12 +936,13 @@
             -0.06312,
             -0.03223,
             -0.01794,
-            -0.01222
+            -0.01222,
+            -0.01618
           ],
           "benchmark_missing": []
         }
       },
-      "narrative": "NOT ELIGIBLE: sleeve is exits_only (no new evidence accrues). 120 sessions since 2026-07-06. Alpha vs SPY -31.9%/yr (beta 0.47, n=42); always-valid bounds [-619.8%, +576.3%]/yr. Binding: Paper track record (trading sessions) \u2014 43 active sessions since the version start (120 total, 77 halted/frozen excluded). Not yet measured (blocks GO): edge, slippage. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
+      "narrative": "NOT ELIGIBLE: sleeve is exits_only (no new evidence accrues). 121 sessions since 2026-07-06. Alpha vs SPY -29.2%/yr (beta 0.47, n=43); always-valid bounds [-587.0%, +553.9%]/yr. Binding: Paper track record (trading sessions) \u2014 44 active sessions since the version start (121 total, 77 halted/frozen excluded). Not yet measured (blocks GO): edge, slippage. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
     },
     {
       "id": "p1-multifactor-satellite-v2",
@@ -1039,13 +1047,13 @@
           "id": "kill_switch_headroom",
           "name": "Kill-switch headroom",
           "threshold": ">= 6% (live kill switch - drawdown from its reference)",
-          "value": 0.0919,
+          "value": 0.0933,
           "status": "pass",
-          "detail": "18% kill switch; drawdown 8.81% from $100,000 (P1 risk_officer.drawdown_reference_equity (max(start, verified peak)))",
+          "detail": "18% kill switch; drawdown 8.67% from $100,000 (P1 risk_officer.drawdown_reference_equity (max(start, verified peak)))",
           "eta_sessions": null,
           "hard": true,
           "reference_equity": 100000.0,
-          "current_drawdown": 0.0881
+          "current_drawdown": 0.0867
         },
         {
           "id": "worst_day",
@@ -1138,7 +1146,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -1146,10 +1154,10 @@
           "id": "exception_free",
           "name": "Unhandled-exception-free sessions",
           "threshold": ">= 30 consecutive sessions with zero failed runs",
-          "value": 28,
+          "value": 29,
           "status": "insufficient",
-          "detail": "28 consecutive clean sessions",
-          "eta_sessions": 2,
+          "detail": "29 consecutive clean sessions",
+          "eta_sessions": 1,
           "hard": true
         }
       ],
@@ -1300,15 +1308,15 @@
       "claims_edge": true,
       "window": {
         "start": "2026-07-06",
-        "end": "2026-12-22",
-        "trading_days": 120,
-        "active_trading_days": 120,
+        "end": "2026-12-23",
+        "trading_days": 121,
+        "active_trading_days": 121,
         "halted_sessions": 0,
-        "daily_returns": 119,
-        "edge_returns": 119,
-        "aligned_with_spy": 119,
+        "daily_returns": 120,
+        "edge_returns": 120,
+        "aligned_with_spy": 120,
         "missing_sessions": [
-          "2026-12-22"
+          "2026-12-23"
         ],
         "data_fault_sessions": [],
         "cash_flow_sessions": []
@@ -1329,9 +1337,9 @@
           "id": "track_record",
           "name": "Paper track record (trading sessions)",
           "threshold": ">= 90",
-          "value": 120,
+          "value": 121,
           "status": "pass",
-          "detail": "120 active sessions since the version start (120 total, 0 halted/frozen excluded)",
+          "detail": "121 active sessions since the version start (121 total, 0 halted/frozen excluded)",
           "eta_sessions": 0,
           "hard": true
         },
@@ -1340,15 +1348,15 @@
           "name": "Benchmark-relative edge (always-valid alpha bound vs SPY)",
           "threshold": "lower confidence-sequence bound on alpha > 0 (level 0.05/K), n >= 60",
           "value": {
-            "alpha_annual": 0.0063,
-            "t_hac": 0.095,
-            "dsr": 0.0209,
-            "n": 119,
-            "cs_lower": -0.43,
-            "cs_upper": 0.4799
+            "alpha_annual": 0.011,
+            "t_hac": 0.168,
+            "dsr": 0.0246,
+            "n": 120,
+            "cs_lower": -0.4208,
+            "cs_upper": 0.4816
           },
           "status": "insufficient",
-          "detail": "alpha +0.63%/yr (beta 0.59); always-valid bounds [-43.00%, +47.99%]/yr at level 0.0083; info: t_HAC 0.09, DSR@34 0.021",
+          "detail": "alpha +1.10%/yr (beta 0.59); always-valid bounds [-42.08%, +48.16%]/yr at level 0.0083; info: t_HAC 0.17, DSR@34 0.025",
           "eta_sessions": null,
           "hard": true
         },
@@ -1378,7 +1386,7 @@
           "threshold": "<= 15%",
           "value": 0.0704,
           "status": "pass",
-          "detail": "window 7.04% over 119 sessions; whole paper period 7.04%",
+          "detail": "window 7.04% over 120 sessions; whole paper period 7.04%",
           "eta_sessions": null,
           "hard": true,
           "window_value": 0.0704,
@@ -1423,7 +1431,7 @@
           "value": 3,
           "status": "insufficient",
           "detail": "pre-registered P2 scorecard post cohort (generated 2026-10-23); 3 in window",
-          "eta_sessions": 1880,
+          "eta_sessions": 1896,
           "hard": true
         },
         {
@@ -1433,7 +1441,7 @@
           "value": 0.0,
           "status": "insufficient",
           "detail": "PF not judged below 50 round trips (value shown)",
-          "eta_sessions": 1880,
+          "eta_sessions": 1896,
           "hard": true
         },
         {
@@ -1450,7 +1458,7 @@
               "return": -0.0597
             },
             "bear": {
-              "sessions": 20,
+              "sessions": 21,
               "return": 0.0372
             }
           },
@@ -1495,7 +1503,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -1503,31 +1511,31 @@
           "id": "exception_free",
           "name": "Unhandled-exception-free sessions",
           "threshold": ">= 30 consecutive sessions with zero failed runs",
-          "value": 2,
+          "value": 3,
           "status": "insufficient",
-          "detail": "2 consecutive clean sessions",
-          "eta_sessions": 28,
+          "detail": "3 consecutive clean sessions",
+          "eta_sessions": 27,
           "hard": true
         }
       ],
       "edge": {
-        "alpha": 0.006301,
-        "alpha_daily": 2.5e-05,
-        "beta": 0.5929,
-        "t_hac": 0.0949,
-        "ir": 0.1317,
-        "psr": 0.5359,
-        "dsr": 0.0209,
+        "alpha": 0.011036,
+        "alpha_daily": 4.379e-05,
+        "beta": 0.5923,
+        "t_hac": 0.1676,
+        "ir": 0.2311,
+        "psr": 0.5631,
+        "dsr": 0.0246,
         "dsr_informational": true,
-        "n": 119,
+        "n": 120,
         "trial_count": 34,
         "z_required": 3.769,
         "rf_source": "BIL daily total return",
         "status": "insufficient",
         "eta_state": "uncertain",
         "decision_rule": "confidence_sequence",
-        "cs_lower": -0.43004,
-        "cs_upper": 0.47989,
+        "cs_lower": -0.420819,
+        "cs_upper": 0.481578,
         "alpha_level": 0.008333,
         "rho": 252
       },
@@ -1537,12 +1545,12 @@
           "sessions_remaining": null,
           "median_sessions": null,
           "pessimistic_sessions": null,
-          "optimistic_sessions": 1185,
+          "optimistic_sessions": 1052,
           "n_required": null,
           "detail": "crossing beyond 2520 sessions at the estimate; the upper bound keeps it open \u2014 no central projection",
           "median_date": null,
           "pessimistic_date": null,
-          "optimistic_date": "2031-09-12"
+          "optimistic_date": "2031-03-05"
         },
         "overall": {
           "sessions_remaining": null,
@@ -1552,10 +1560,10 @@
           "edge_range": {
             "median_sessions": null,
             "pessimistic_sessions": null,
-            "optimistic_sessions": 1185,
+            "optimistic_sessions": 1052,
             "median_date": null,
             "pessimistic_date": null,
-            "optimistic_date": "2031-09-12"
+            "optimistic_date": "2031-03-05"
           }
         }
       },
@@ -1666,7 +1674,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "lower": [
             -37.83377,
@@ -1767,7 +1776,8 @@
             -0.44352,
             -0.43751,
             -0.42824,
-            -0.43004
+            -0.43004,
+            -0.42082
           ],
           "upper": [
             39.96379,
@@ -1868,7 +1878,8 @@
             0.48849,
             0.48717,
             0.48915,
-            0.47989
+            0.47989,
+            0.48158
           ],
           "point": [
             1.06501,
@@ -1969,7 +1980,8 @@
             0.02248,
             0.02483,
             0.03046,
-            0.02492
+            0.02492,
+            0.03038
           ]
         },
         "window": {
@@ -2092,7 +2104,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "cum_return": [
             0.0039,
@@ -2213,7 +2226,8 @@
             -0.0286,
             -0.00864,
             0.00258,
-            0.00395
+            0.00395,
+            0.00391
           ],
           "drawdown": [
             0.0,
@@ -2334,7 +2348,8 @@
             -0.0651,
             -0.0459,
             -0.0351,
-            -0.03378
+            -0.03378,
+            -0.03381
           ],
           "benchmark_cum": [
             0.0086,
@@ -2455,12 +2470,13 @@
             -0.06312,
             -0.03223,
             -0.01794,
-            -0.01222
+            -0.01222,
+            -0.01618
           ],
           "benchmark_missing": []
         }
       },
-      "narrative": "NOT READY: 9/14 hard gates pass. 120 sessions since 2026-07-06. Alpha vs SPY +0.6%/yr (beta 0.59, n=119); always-valid bounds [-43.0%, +48.0%]/yr. Binding: Benchmark-relative edge (always-valid alpha bound vs SPY) \u2014 alpha +0.63%/yr (beta 0.59); always-valid bounds [-43.00%, +47.99%]/yr at level 0.0083; info: t_HAC 0.09, DSR@34 0.021. ETA: no projection \u2014 no convergence path for: edge, slippage. Returns are BOOK-level (whole account)."
+      "narrative": "NOT READY: 9/14 hard gates pass. 121 sessions since 2026-07-06. Alpha vs SPY +1.1%/yr (beta 0.59, n=120); always-valid bounds [-42.1%, +48.2%]/yr. Binding: Benchmark-relative edge (always-valid alpha bound vs SPY) \u2014 alpha +1.10%/yr (beta 0.59); always-valid bounds [-42.08%, +48.16%]/yr at level 0.0083; info: t_HAC 0.17, DSR@34 0.025. ETA: no projection \u2014 no convergence path for: edge, slippage. Returns are BOOK-level (whole account)."
     },
     {
       "id": "p2-benchmark-etf-v1",
@@ -2477,15 +2493,15 @@
       "claims_edge": false,
       "window": {
         "start": "2026-06-02",
-        "end": "2026-12-22",
-        "trading_days": 142,
-        "active_trading_days": 142,
+        "end": "2026-12-23",
+        "trading_days": 143,
+        "active_trading_days": 143,
         "halted_sessions": 0,
-        "daily_returns": 141,
-        "edge_returns": 141,
-        "aligned_with_spy": 141,
+        "daily_returns": 142,
+        "edge_returns": 142,
+        "aligned_with_spy": 142,
         "missing_sessions": [
-          "2026-12-22"
+          "2026-12-23"
         ],
         "data_fault_sessions": [],
         "cash_flow_sessions": []
@@ -2500,9 +2516,9 @@
           "id": "track_record",
           "name": "Paper track record (trading sessions)",
           "threshold": ">= 90",
-          "value": 142,
+          "value": 143,
           "status": "pass",
-          "detail": "142 active sessions since the version start (142 total, 0 halted/frozen excluded)",
+          "detail": "143 active sessions since the version start (143 total, 0 halted/frozen excluded)",
           "eta_sessions": 0,
           "hard": true
         },
@@ -2522,7 +2538,7 @@
           "threshold": "<= 15%",
           "value": 0.0704,
           "status": "pass",
-          "detail": "window 7.04% over 141 sessions; whole paper period 7.04%",
+          "detail": "window 7.04% over 142 sessions; whole paper period 7.04%",
           "eta_sessions": null,
           "hard": true,
           "window_value": 0.0704,
@@ -2594,7 +2610,7 @@
               "return": -0.0597
             },
             "bear": {
-              "sessions": 20,
+              "sessions": 21,
               "return": 0.0372
             }
           },
@@ -2639,7 +2655,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -2647,10 +2663,10 @@
           "id": "exception_free",
           "name": "Unhandled-exception-free sessions",
           "threshold": ">= 30 consecutive sessions with zero failed runs",
-          "value": 2,
+          "value": 3,
           "status": "insufficient",
-          "detail": "2 consecutive clean sessions",
-          "eta_sessions": 28,
+          "detail": "3 consecutive clean sessions",
+          "eta_sessions": 27,
           "hard": true
         }
       ],
@@ -2681,7 +2697,7 @@
           "sessions_remaining": null
         },
         "overall": {
-          "sessions_remaining": 28,
+          "sessions_remaining": 27,
           "projected_date": "2027-02-03",
           "label": "estimate (current alpha / trade / clean-session rates held constant)",
           "excludes_measurement_gaps": [
@@ -2846,7 +2862,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "cum_return": [
             0.00043,
@@ -2989,7 +3006,8 @@
             -0.01417,
             0.00607,
             0.01746,
-            0.01885
+            0.01885,
+            0.01882
           ],
           "drawdown": [
             0.0,
@@ -3132,7 +3150,8 @@
             -0.0651,
             -0.0459,
             -0.0351,
-            -0.03378
+            -0.03378,
+            -0.03381
           ],
           "benchmark_cum": [
             0.00136,
@@ -3275,12 +3294,13 @@
             -0.07754,
             -0.04712,
             -0.03305,
-            -0.02741
+            -0.02741,
+            -0.03131
           ],
           "benchmark_missing": []
         }
       },
-      "narrative": "BETA_SLEEVE \u2014 no edge claim; readiness = risk/ops only. 9/11 hard gates pass. 142 sessions since 2026-06-02. Binding: Unhandled-exception-free sessions \u2014 2 consecutive clean sessions. ETA 2027-02-03 (estimate (current alpha / trade / clean-session rates held constant)). Not yet measured (blocks GO): slippage. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
+      "narrative": "BETA_SLEEVE \u2014 no edge claim; readiness = risk/ops only. 9/11 hard gates pass. 143 sessions since 2026-06-02. Binding: Unhandled-exception-free sessions \u2014 3 consecutive clean sessions. ETA 2027-02-03 (estimate (current alpha / trade / clean-session rates held constant)). Not yet measured (blocks GO): slippage. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
     },
     {
       "id": "p3-event-driven-legacy",
@@ -3385,13 +3405,13 @@
           "id": "kill_switch_headroom",
           "name": "Kill-switch headroom",
           "threshold": ">= 6% (live kill switch - drawdown from its reference)",
-          "value": 0.16,
+          "value": 0.1565,
           "status": "pass",
-          "detail": "18% kill switch; drawdown 2.00% from $100,000 (P3 engine has only a daily-loss kill switch; system 18% drawdown limit from starting equity)",
+          "detail": "18% kill switch; drawdown 2.35% from $100,000 (P3 engine has only a daily-loss kill switch; system 18% drawdown limit from starting equity)",
           "eta_sessions": null,
           "hard": true,
           "reference_equity": 100000.0,
-          "current_drawdown": 0.02
+          "current_drawdown": 0.0235
         },
         {
           "id": "worst_day",
@@ -3488,7 +3508,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -4230,15 +4250,15 @@
       "claims_edge": true,
       "window": {
         "start": "2026-10-23",
-        "end": "2026-12-22",
-        "trading_days": 42,
-        "active_trading_days": 42,
+        "end": "2026-12-23",
+        "trading_days": 43,
+        "active_trading_days": 43,
         "halted_sessions": 0,
-        "daily_returns": 41,
-        "edge_returns": 41,
-        "aligned_with_spy": 41,
+        "daily_returns": 42,
+        "edge_returns": 42,
+        "aligned_with_spy": 42,
         "missing_sessions": [
-          "2026-12-22"
+          "2026-12-23"
         ],
         "data_fault_sessions": [],
         "cash_flow_sessions": []
@@ -4264,10 +4284,10 @@
           "id": "track_record",
           "name": "Paper track record (trading sessions)",
           "threshold": ">= 90",
-          "value": 42,
+          "value": 43,
           "status": "insufficient",
-          "detail": "42 active sessions since the version start (42 total, 0 halted/frozen excluded)",
-          "eta_sessions": 48,
+          "detail": "43 active sessions since the version start (43 total, 0 halted/frozen excluded)",
+          "eta_sessions": 47,
           "hard": true
         },
         {
@@ -4275,12 +4295,12 @@
           "name": "Benchmark-relative edge (always-valid alpha bound vs SPY)",
           "threshold": "lower confidence-sequence bound on alpha > 0 (level 0.05/K), n >= 60",
           "value": {
-            "alpha_annual": 0.0219,
-            "t_hac": 0.184,
-            "dsr": 0.0227,
-            "n": 41,
-            "cs_lower": -2.1799,
-            "cs_upper": 2.1959
+            "alpha_annual": 0.0111,
+            "t_hac": 0.094,
+            "dsr": 0.0182,
+            "n": 42,
+            "cs_lower": -2.102,
+            "cs_upper": 2.0764
           },
           "status": "not_measured",
           "detail": "no clean sleeve series: book-level series owned by NO sleeve (ambiguous owns_book_edge) (stats shown are the book's)",
@@ -4311,7 +4331,7 @@
           "name": "Live incubation consistent with the backtest (Stage B)",
           "threshold": ">= 60 returns; not significantly below 0.5x backtest Sharpe; vol ratio in [0.5, 1.5]; max DD <= 1.5x backtest",
           "value": {
-            "n": 41
+            "n": 42
           },
           "status": "not_measured",
           "detail": "no clean sleeve series: book-level series owned by NO sleeve (ambiguous owns_book_edge)",
@@ -4324,7 +4344,7 @@
           "threshold": "<= 15%",
           "value": 0.1091,
           "status": "pass",
-          "detail": "window 5.23% over 41 sessions; whole paper period 10.91%",
+          "detail": "window 5.23% over 42 sessions; whole paper period 10.91%",
           "eta_sessions": null,
           "hard": true,
           "window_value": 0.0523,
@@ -4334,13 +4354,13 @@
           "id": "kill_switch_headroom",
           "name": "Kill-switch headroom",
           "threshold": ">= 6% (live kill switch - drawdown from its reference)",
-          "value": 0.16,
+          "value": 0.1565,
           "status": "pass",
-          "detail": "18% kill switch; drawdown 2.00% from $100,000 (P3 engine has only a daily-loss kill switch; system 18% drawdown limit from starting equity)",
+          "detail": "18% kill switch; drawdown 2.35% from $100,000 (P3 engine has only a daily-loss kill switch; system 18% drawdown limit from starting equity)",
           "eta_sessions": null,
           "hard": true,
           "reference_equity": 100000.0,
-          "current_drawdown": 0.02
+          "current_drawdown": 0.0235
         },
         {
           "id": "worst_day",
@@ -4358,8 +4378,8 @@
           "threshold": "<= 3.0%",
           "value": null,
           "status": "insufficient",
-          "detail": "refused: n=41 < 60",
-          "eta_sessions": 19,
+          "detail": "refused: n=42 < 60",
+          "eta_sessions": 18,
           "hard": true
         },
         {
@@ -4396,8 +4416,8 @@
               "return": -0.0432
             },
             "bear": {
-              "sessions": 20,
-              "return": 0.0368
+              "sessions": 21,
+              "return": 0.0331
             }
           },
           "status": "pass",
@@ -4441,7 +4461,7 @@
           "threshold": "state updated within 1 session",
           "value": 0,
           "status": "pass",
-          "detail": "last activity 2026-12-22",
+          "detail": "last activity 2026-12-23",
           "eta_sessions": null,
           "hard": true
         },
@@ -4457,23 +4477,23 @@
         }
       ],
       "edge": {
-        "alpha": 0.02186,
-        "alpha_daily": 8.675e-05,
-        "beta": 0.4755,
-        "t_hac": 0.1839,
-        "ir": 0.4346,
-        "psr": 0.5682,
-        "dsr": 0.0227,
+        "alpha": 0.011148,
+        "alpha_daily": 4.424e-05,
+        "beta": 0.476,
+        "t_hac": 0.0945,
+        "ir": 0.2236,
+        "psr": 0.5358,
+        "dsr": 0.0182,
         "dsr_informational": true,
-        "n": 41,
+        "n": 42,
         "trial_count": 40,
         "z_required": 3.834,
         "rf_source": "BIL daily total return",
         "status": "insufficient",
         "eta_state": "uncertain",
         "decision_rule": "confidence_sequence",
-        "cs_lower": -2.179881,
-        "cs_upper": 2.195916,
+        "cs_lower": -2.101968,
+        "cs_upper": 2.07642,
         "alpha_level": 0.008333,
         "rho": 252
       },
@@ -4483,15 +4503,15 @@
           "sessions_remaining": null,
           "median_sessions": null,
           "pessimistic_sessions": null,
-          "optimistic_sessions": 419,
+          "optimistic_sessions": 478,
           "n_required": null,
           "detail": "crossing beyond 2520 sessions at the estimate; the upper bound keeps it open \u2014 no central projection",
           "median_date": null,
           "pessimistic_date": null,
-          "optimistic_date": "2028-08-23"
+          "optimistic_date": "2028-11-16"
         },
         "overall": {
-          "sessions_remaining": 48,
+          "sessions_remaining": 47,
           "projected_date": "2027-03-04",
           "label": "estimate (current alpha / trade / clean-session rates held constant)",
           "excludes_measurement_gaps": [
@@ -4500,10 +4520,10 @@
           "edge_range": {
             "median_sessions": null,
             "pessimistic_sessions": null,
-            "optimistic_sessions": 419,
+            "optimistic_sessions": 478,
             "median_date": null,
             "pessimistic_date": null,
-            "optimistic_date": "2028-08-23"
+            "optimistic_date": "2028-11-16"
           }
         }
       },
@@ -4538,7 +4558,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "lower": [
             -42.67625,
@@ -4561,7 +4582,8 @@
             -2.4843,
             -2.32831,
             -2.25701,
-            -2.17988
+            -2.17988,
+            -2.10197
           ],
           "upper": [
             42.7755,
@@ -4584,7 +4606,8 @@
             2.63144,
             2.51123,
             2.33495,
-            2.19592
+            2.19592,
+            2.07642
           ],
           "point": [
             0.04962,
@@ -4607,7 +4630,8 @@
             0.07357,
             0.09146,
             0.03897,
-            0.00802
+            0.00802,
+            -0.01277
           ]
         },
         "window": {
@@ -4652,7 +4676,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-21"
+            "2026-12-21",
+            "2026-12-22"
           ],
           "cum_return": [
             -5e-05,
@@ -4695,7 +4720,8 @@
             -0.03189,
             -0.01506,
             -0.01139,
-            -0.0109
+            -0.0109,
+            -0.01443
           ],
           "drawdown": [
             -5e-05,
@@ -4738,7 +4764,8 @@
             -0.03825,
             -0.02154,
             -0.01788,
-            -0.01741
+            -0.01741,
+            -0.02091
           ],
           "benchmark_cum": [
             -0.0055,
@@ -4781,12 +4808,13 @@
             -0.0889,
             -0.05885,
             -0.04496,
-            -0.03939
+            -0.03939,
+            -0.04324
           ],
           "benchmark_missing": []
         }
       },
-      "narrative": "NOT READY: 9/12 hard gates pass. 42 sessions since 2026-10-23. Alpha vs SPY +2.2%/yr (beta 0.48, n=41); always-valid bounds [-218.0%, +219.6%]/yr. Binding: Paper track record (trading sessions) \u2014 42 active sessions since the version start (42 total, 0 halted/frozen excluded). ETA 2027-03-04 (estimate (current alpha / trade / clean-session rates held constant)). Not yet measured (blocks GO): edge. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
+      "narrative": "NOT READY: 9/12 hard gates pass. 43 sessions since 2026-10-23. Alpha vs SPY +1.1%/yr (beta 0.48, n=42); always-valid bounds [-210.2%, +207.6%]/yr. Binding: Paper track record (trading sessions) \u2014 43 active sessions since the version start (43 total, 0 halted/frozen excluded). ETA 2027-03-04 (estimate (current alpha / trade / clean-session rates held constant)). Not yet measured (blocks GO): edge. Returns are BOOK-level and SHARED with another sleeve: no edge credit."
     }
   ],
   "books": {
@@ -4796,10 +4824,10 @@
       "equity_sources_tried": [
         "alpaca portfolio history (1D)"
       ],
-      "equity_points": 147,
+      "equity_points": 148,
       "first_date": "2026-05-22",
-      "last_date": "2026-12-21",
-      "last_equity": 91188.58,
+      "last_date": "2026-12-22",
+      "last_equity": 91329.45,
       "sleeves": [
         "p1-momentum-v1",
         "p1-multifactor-satellite-v2"
@@ -4817,7 +4845,7 @@
       "max_drawdown_paper_period": 0.1039,
       "kill_switch": {
         "reference_equity": 100000.0,
-        "current_equity": 91188.58,
+        "current_equity": 91329.45,
         "kill_drawdown": 0.18,
         "basis": "start",
         "source": "P1 risk_officer.drawdown_reference_equity (max(start, verified peak))"
@@ -4968,7 +4996,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "cum_return": [
           0.0,
@@ -5115,7 +5144,8 @@
           -0.09652,
           -0.09154,
           -0.09011,
-          -0.08917
+          -0.08917,
+          -0.08777
         ],
         "drawdown": [
           0.0,
@@ -5262,7 +5292,8 @@
           -0.09981,
           -0.09485,
           -0.09343,
-          -0.0925
+          -0.0925,
+          -0.0911
         ],
         "benchmark_cum": [
           0.00642,
@@ -5409,7 +5440,8 @@
           -0.06189,
           -0.03096,
           -0.01666,
-          -0.01092
+          -0.01092,
+          -0.01488
         ],
         "benchmark_missing": []
       },
@@ -5425,10 +5457,10 @@
       "equity_sources_tried": [
         "alpaca portfolio history (1D)"
       ],
-      "equity_points": 146,
+      "equity_points": 147,
       "first_date": "2026-05-26",
-      "last_date": "2026-12-21",
-      "last_equity": 102137.01,
+      "last_date": "2026-12-22",
+      "last_equity": 102133.5,
       "sleeves": [
         "p2-copy-v2",
         "p2-benchmark-etf-v1"
@@ -5443,7 +5475,7 @@
       "max_drawdown_paper_period": 0.0704,
       "kill_switch": {
         "reference_equity": 100000.0,
-        "current_equity": 102137.01,
+        "current_equity": 102133.5,
         "kill_drawdown": 0.15,
         "basis": "start",
         "source": "P2 check_kill_switch: drawdown from initial capital $100,000"
@@ -5593,7 +5625,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "cum_return": [
           -0.00022,
@@ -5739,7 +5772,8 @@
           -0.01144,
           0.00886,
           0.02028,
-          0.02168
+          0.02168,
+          0.02164
         ],
         "drawdown": [
           -0.00022,
@@ -5885,7 +5919,8 @@
           -0.0651,
           -0.0459,
           -0.0351,
-          -0.03378
+          -0.03378,
+          -0.03381
         ],
         "benchmark_cum": [
           0.00545,
@@ -6031,7 +6066,8 @@
           -0.06788,
           -0.03715,
           -0.02293,
-          -0.01724
+          -0.01724,
+          -0.02117
         ],
         "benchmark_missing": []
       },
@@ -6047,10 +6083,10 @@
       "equity_sources_tried": [
         "alpaca portfolio history (1D)"
       ],
-      "equity_points": 146,
+      "equity_points": 147,
       "first_date": "2026-05-26",
-      "last_date": "2026-12-21",
-      "last_equity": 98003.99,
+      "last_date": "2026-12-22",
+      "last_equity": 97654.32,
       "sleeves": [
         "p3-event-driven-legacy",
         "p3-crisis-core-v1-forward"
@@ -6065,7 +6101,7 @@
       "max_drawdown_paper_period": 0.1091,
       "kill_switch": {
         "reference_equity": 100000.0,
-        "current_equity": 98003.99,
+        "current_equity": 97654.32,
         "kill_drawdown": 0.18,
         "basis": "start",
         "source": "P3 engine has only a daily-loss kill switch; system 18% drawdown limit from starting equity"
@@ -6215,7 +6251,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "cum_return": [
           0.00415,
@@ -6361,7 +6398,8 @@
           -0.04114,
           -0.02447,
           -0.02083,
-          -0.02035
+          -0.02035,
+          -0.02385
         ],
         "drawdown": [
           0.0,
@@ -6507,7 +6545,8 @@
           -0.09592,
           -0.08021,
           -0.07677,
-          -0.07632
+          -0.07632,
+          -0.07962
         ],
         "benchmark_cum": [
           0.00545,
@@ -6653,7 +6692,8 @@
           -0.06788,
           -0.03715,
           -0.02293,
-          -0.01724
+          -0.01724,
+          -0.02117
         ],
         "benchmark_missing": []
       },
@@ -6679,7 +6719,7 @@
     "portfolio_3: cash-flow sessions excluded from returns: ['2026-05-27']"
   ],
   "provenance": {
-    "as_of": "2026-12-23T03:40:27.430776+00:00",
+    "as_of": "2026-12-24T02:55:44.572343+00:00",
     "inputs": [
       {
         "path": "config/strategy_registry.json",
@@ -6708,19 +6748,19 @@
       {
         "path": "data/reconciliation_report.json",
         "exists": true,
-        "sha256": "b4e5265db8c1c711473c2327be05b2e4ddcb805fa362e9cb9f444998b7766c7e",
+        "sha256": "c7e4c3cfd1fd8511b951e15e2ca83c70a0b0a6bc9552e71c91fa02a755e3b2f5",
         "bytes": 300
       },
       {
         "path": "political-copy-bot/data/trade_log.json",
         "exists": true,
-        "sha256": "ff5e1291b23851e9c9ad4491287e5e9d2dc9c479e89ea8538631c2ad4ba8dc20",
-        "bytes": 47893
+        "sha256": "fadc21cef400b35093c4659f239567c66c421c626603ff623b662da086c52dee",
+        "bytes": 49396
       },
       {
         "path": "political-copy-bot/data/reconciliation_report.json",
         "exists": true,
-        "sha256": "1e2c4ad26044855a9165b04a665da4ff342871ce6127d9566016808dc558b418",
+        "sha256": "064683b42621c2da41d2adbe03b9a7fa3ad76292be82326d11c682c5f75eb0b0",
         "bytes": 296
       },
       {
@@ -6732,11 +6772,11 @@
       {
         "path": "event-driven-bot/data/reconciliation_report.json",
         "exists": true,
-        "sha256": "f551df6b9cd39e61f9c61bbfd005d5259c28c70aa6f9d0bbdc3d4e199f83fcc2",
+        "sha256": "77b13a52039f044b24ce278a92152e82f81fc51555cce0056b792db3c1fa50c4",
         "bytes": 277
       }
     ],
-    "combined_sha256": "94eaa7ae5d85be29836e14f4a350443314d2ff6549b498017327e26677883d58",
+    "combined_sha256": "ab4da42bfe5d14c704860553322dee8a5eb9c69fd57bed03d4208d977183a2f1",
     "meta": {
       "engine": "scripts/readiness_engine.py"
     }
