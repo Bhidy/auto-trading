@@ -1,20 +1,35 @@
 {
-  "timestamp": "2026-12-18T14:40:46.118695+00:00",
+  "timestamp": "2026-12-28T14:40:56.254274+00:00",
   "signals": [
     {
-      "symbol": "VLO",
-      "sector": "Energy",
+      "symbol": "EW",
+      "sector": "Healthcare",
       "signal": "NEWS_BUY",
       "score": 0.3,
-      "headline": "Mizuho Securities Upgrades Valero Energy to Outperform",
+      "headline": "Argus Adjusts Price Target on Edwards Lifesciences to $125 From $115, Maintains Buy Rating",
       "source": "fiscal.ai",
-      "created_at": "2026-12-18T14:32:38Z",
+      "created_at": "2026-12-28T14:32:02Z",
       "reasons": [
-        "Positive: 'outperform'"
+        "Positive: 'buy rating'"
       ],
       "tranche": "event_driven",
-      "price": 356.72,
-      "atr": 14.64
+      "price": 104.61,
+      "atr": 2.5
+    },
+    {
+      "symbol": "JNJ",
+      "sector": "Healthcare",
+      "signal": "NEWS_BUY",
+      "score": 0.3,
+      "headline": "Johnson & Johnson Completes Acquisition of Ollin Biosciences",
+      "source": "fiscal.ai",
+      "created_at": "2026-12-28T14:31:30Z",
+      "reasons": [
+        "Positive: 'acquisition'"
+      ],
+      "tranche": "event_driven",
+      "price": 255.67,
+      "atr": 6.36
     }
   ]
 }

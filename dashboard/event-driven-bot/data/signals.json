@@ -1,94 +1,23 @@
 {
-  "timestamp": "2026-12-24T14:40:33.790700+00:00",
-  "total_signals": 20,
+  "timestamp": "2026-12-28T14:40:55.025776+00:00",
+  "total_signals": 7,
   "signals": [
     {
-      "symbol": "CHTR",
-      "sector": "Telecom",
+      "symbol": "AMT",
+      "sector": "RealEstate",
       "signal": "BUY",
-      "score": 0.75,
-      "price": 178.39,
-      "atr": 8.95,
-      "rs_vs_spy": 31.33,
-      "rsi": 77.1,
-      "rvol": 1.0,
+      "score": 0.8,
+      "price": 191.53,
+      "atr": 4.21,
+      "rs_vs_spy": 18.79,
+      "rsi": 59.0,
+      "rvol": 1.14,
       "reasons": [
-        "Breaking upper BB ($167.45)",
+        "Breaking upper BB ($192.11)",
         "MACD bullish crossover",
-        "Strong RS vs SPY (+31.3%)",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "PG",
-      "sector": "Consumer",
-      "signal": "BUY",
-      "score": 0.75,
-      "price": 177.08,
-      "atr": 2.76,
-      "rs_vs_spy": 28.27,
-      "rsi": 71.3,
-      "rvol": 0.94,
-      "reasons": [
-        "Breaking upper BB ($177.71)",
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+28.3%)",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "FTNT",
-      "sector": "Tech",
-      "signal": "BUY",
-      "score": 0.75,
-      "price": 184.56,
-      "atr": 9.8,
-      "rs_vs_spy": 20.6,
-      "rsi": 70.6,
-      "rvol": 1.49,
-      "reasons": [
-        "Breaking upper BB ($177.39)",
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+20.6%)",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "CSCO",
-      "sector": "Tech",
-      "signal": "BUY",
-      "score": 0.75,
-      "price": 117.01,
-      "atr": 4.44,
-      "rs_vs_spy": 13.32,
-      "rsi": 69.8,
-      "rvol": 1.12,
-      "reasons": [
-        "Breaking upper BB ($113.14)",
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+13.3%)",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "CMCSA",
-      "sector": "Media",
-      "signal": "BUY",
-      "score": 0.75,
-      "price": 27.31,
-      "atr": 0.84,
-      "rs_vs_spy": 12.92,
-      "rsi": 69.1,
-      "rvol": 1.24,
-      "reasons": [
-        "Breaking upper BB ($26.49)",
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+12.9%)",
-        "Above EMA50 & EMA200"
+        "Strong RS vs SPY (+18.8%)",
+        "Above EMA50 & EMA200",
+        "RSI in sweet spot (59)"
       ],
       "tranche": "core_swing"
     },
@@ -99,209 +28,31 @@
       "score": 0.6,
       "price": 30.95,
       "atr": 0.31,
-      "rs_vs_spy": 22.77,
+      "rs_vs_spy": 28.06,
       "rsi": 75.2,
       "rvol": 1.89,
       "reasons": [
         "MACD bullish crossover",
         "High RVOL (1.9x)",
-        "Strong RS vs SPY (+22.8%)",
+        "Strong RS vs SPY (+28.1%)",
         "Above EMA50 & EMA200"
       ],
       "tranche": "core_swing"
     },
     {
-      "symbol": "VZ",
-      "sector": "Telecom",
+      "symbol": "SNPS",
+      "sector": "Tech",
       "signal": "BUY",
       "score": 0.6,
-      "price": 49.03,
-      "atr": 1.11,
-      "rs_vs_spy": 2.54,
-      "rsi": 67.6,
-      "rvol": 1.03,
-      "reasons": [
-        "Breaking upper BB ($48.82)",
-        "MACD bullish crossover",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "PFE",
-      "sector": "Healthcare",
-      "signal": "BUY",
-      "score": 0.53,
-      "price": 28.73,
-      "atr": 0.63,
-      "rs_vs_spy": 8.32,
-      "rsi": 50.3,
-      "rvol": 0.89,
+      "price": 447.22,
+      "atr": 20.76,
+      "rs_vs_spy": 27.04,
+      "rsi": 53.2,
+      "rvol": 1.44,
       "reasons": [
         "MACD bullish crossover",
         "MACD crossover below zero (structural reversal)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (50)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "AMGN",
-      "sector": "Healthcare",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 481.12,
-      "atr": 12.11,
-      "rs_vs_spy": 30.21,
-      "rsi": 60.6,
-      "rvol": 0.89,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+30.2%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (61)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "MA",
-      "sector": "Financials",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 677.43,
-      "atr": 13.31,
-      "rs_vs_spy": 24.24,
-      "rsi": 64.6,
-      "rvol": 0.88,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+24.2%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (65)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "V",
-      "sector": "Financials",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 437.47,
-      "atr": 8.3,
-      "rs_vs_spy": 23.55,
-      "rsi": 64.4,
-      "rvol": 0.78,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+23.6%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (64)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "MMM",
-      "sector": "Industrials",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 191.49,
-      "atr": 4.05,
-      "rs_vs_spy": 22.0,
-      "rsi": 62.4,
-      "rvol": 0.85,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+22.0%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (62)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "DHR",
-      "sector": "Healthcare",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 235.62,
-      "atr": 5.81,
-      "rs_vs_spy": 21.92,
-      "rsi": 58.7,
-      "rvol": 0.79,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+21.9%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (59)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "HON",
-      "sector": "Industrials",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 231.7,
-      "atr": 6.3,
-      "rs_vs_spy": 19.02,
-      "rsi": 57.5,
-      "rvol": 0.86,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+19.0%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (58)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "UPS",
-      "sector": "Industrials",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 114.55,
-      "atr": 2.67,
-      "rs_vs_spy": 19.0,
-      "rsi": 57.3,
-      "rvol": 0.9,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+19.0%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (57)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "TGT",
-      "sector": "Consumer",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 173.68,
-      "atr": 5.23,
-      "rs_vs_spy": 15.94,
-      "rsi": 58.8,
-      "rvol": 0.83,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+15.9%)",
-        "Above EMA50 & EMA200",
-        "RSI in sweet spot (59)"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "AMT",
-      "sector": "RealEstate",
-      "signal": "BUY",
-      "score": 0.5,
-      "price": 186.76,
-      "atr": 4.52,
-      "rs_vs_spy": 12.38,
-      "rsi": 53.2,
-      "rvol": 0.82,
-      "reasons": [
-        "MACD bullish crossover",
-        "Strong RS vs SPY (+12.4%)",
+        "Strong RS vs SPY (+27.0%)",
         "Above EMA50 & EMA200",
         "RSI in sweet spot (53)"
       ],
@@ -311,51 +62,69 @@
       "symbol": "PANW",
       "sector": "Tech",
       "signal": "BUY",
-      "score": 0.45,
-      "price": 471.11,
-      "atr": 25.55,
-      "rs_vs_spy": 43.6,
-      "rsi": 72.7,
-      "rvol": 1.18,
+      "score": 0.5,
+      "price": 439.64,
+      "atr": 25.42,
+      "rs_vs_spy": 26.93,
+      "rsi": 60.7,
+      "rvol": 0.72,
       "reasons": [
         "MACD bullish crossover",
-        "Strong RS vs SPY (+43.6%)",
-        "Above EMA50 & EMA200"
+        "Strong RS vs SPY (+26.9%)",
+        "Above EMA50 & EMA200",
+        "RSI in sweet spot (61)"
       ],
       "tranche": "core_swing"
     },
     {
-      "symbol": "DIS",
-      "sector": "Media",
+      "symbol": "CCI",
+      "sector": "RealEstate",
       "signal": "BUY",
-      "score": 0.45,
-      "price": 133.07,
-      "atr": 2.78,
-      "rs_vs_spy": 30.17,
-      "rsi": 74.9,
-      "rvol": 0.93,
+      "score": 0.5,
+      "price": 85.89,
+      "atr": 2.36,
+      "rs_vs_spy": 26.18,
+      "rsi": 53.4,
+      "rvol": 0.85,
       "reasons": [
         "MACD bullish crossover",
-        "Strong RS vs SPY (+30.2%)",
-        "Above EMA50 & EMA200"
-      ],
-      "tranche": "core_swing"
-    },
-    {
-      "symbol": "DG",
-      "sector": "Consumer",
-      "signal": "BUY",
-      "score": 0.45,
-      "price": 136.71,
-      "atr": 4.65,
-      "rs_vs_spy": 15.57,
-      "rsi": 52.9,
-      "rvol": 1.51,
-      "reasons": [
-        "High RVOL (1.5x)",
-        "Strong RS vs SPY (+15.6%)",
+        "Strong RS vs SPY (+26.2%)",
         "Above EMA50 & EMA200",
         "RSI in sweet spot (53)"
+      ],
+      "tranche": "core_swing"
+    },
+    {
+      "symbol": "CHTR",
+      "sector": "Telecom",
+      "signal": "BUY",
+      "score": 0.45,
+      "price": 173.47,
+      "atr": 8.46,
+      "rs_vs_spy": 39.77,
+      "rsi": 68.6,
+      "rvol": 0.83,
+      "reasons": [
+        "MACD bullish crossover",
+        "Strong RS vs SPY (+39.8%)",
+        "Above EMA50 & EMA200"
+      ],
+      "tranche": "core_swing"
+    },
+    {
+      "symbol": "CSCO",
+      "sector": "Tech",
+      "signal": "BUY",
+      "score": 0.45,
+      "price": 118.44,
+      "atr": 4.78,
+      "rs_vs_spy": 17.15,
+      "rsi": 66.1,
+      "rvol": 1.13,
+      "reasons": [
+        "MACD bullish crossover",
+        "Strong RS vs SPY (+17.1%)",
+        "Above EMA50 & EMA200"
       ],
       "tranche": "core_swing"
     }
