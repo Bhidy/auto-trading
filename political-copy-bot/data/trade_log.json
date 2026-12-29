@@ -1027,7 +1027,14 @@
     "timestamp": "2026-09-29T14:24:46.264900",
     "date": "2026-09-29",
     "reconciled": true,
-    "reconcile_reason": "cost_basis_synced"
+    "reconcile_reason": "cost_basis_synced",
+    "exit_price": 363.95,
+    "exit_timestamp": "2026-12-29T14:41:00.570836+00:00",
+    "exit_reason": "time_exit",
+    "status": "closed",
+    "pnl": 68.22,
+    "realized_pnl": 68.22,
+    "pnl_pct": 10.34
   },
   {
     "symbol": "KO",
@@ -1052,7 +1059,14 @@
     "feed_source": "house_fd",
     "reason": "Copying Kevin Hern BUY of Coca-Cola Company",
     "timestamp": "2026-09-29T14:24:51.541865",
-    "date": "2026-09-29"
+    "date": "2026-09-29",
+    "exit_price": 94.31,
+    "exit_timestamp": "2026-12-29T14:41:03.702821+00:00",
+    "exit_reason": "time_exit",
+    "status": "closed",
+    "pnl": 130.8,
+    "realized_pnl": 130.8,
+    "pnl_pct": 8.35
   },
   {
     "symbol": "AMGN",
@@ -1644,5 +1658,27 @@
     "reason": "Copying Kevin Hern SELL of Coca-Cola Company",
     "timestamp": "2026-12-23T20:02:49.588098",
     "date": "2026-12-23"
+  },
+  {
+    "symbol": "CB",
+    "side": "sell",
+    "qty": 2,
+    "status": "exit_marker",
+    "fill_price": 363.95,
+    "lots_closed_qty": 2.0,
+    "reason": "Alpha-capture time exit 91d at +10.4%",
+    "timestamp": "2026-12-29T14:41:00.572299",
+    "date": "2026-12-29"
+  },
+  {
+    "symbol": "KO",
+    "side": "sell",
+    "qty": 18,
+    "status": "exit_marker",
+    "fill_price": 94.31,
+    "lots_closed_qty": 18.0,
+    "reason": "Alpha-capture time exit 91d at +8.4%",
+    "timestamp": "2026-12-29T14:41:03.704300",
+    "date": "2026-12-29"
   }
 ]
