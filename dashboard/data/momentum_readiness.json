@@ -1,14 +1,14 @@
 {
   "status": "in_progress",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-29",
   "activated_at": "2026-07-06",
   "basis": "p1_account_level",
-  "days_on_paper": 173,
-  "track_days_measured": 123,
+  "days_on_paper": 176,
+  "track_days_measured": 124,
   "oos_sharpe": -0.56,
   "max_drawdown_pct": 8.98,
   "momentum_fills": 19,
-  "rebalance_count": 45,
+  "rebalance_count": 46,
   "latest_vol_scale": 1.0,
   "latest_deployed_pct": 90.0,
   "gates": {
@@ -19,7 +19,7 @@
   },
   "checks": {
     "days_on_paper": {
-      "value": 173,
+      "value": 176,
       "threshold": 90,
       "op": ">=",
       "pass": true
