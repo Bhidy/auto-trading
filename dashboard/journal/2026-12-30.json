@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-31T01:03:59.247814+00:00",
+    "mode": "end-of-day",
+    "account": {
+      "equity": 91837.34,
+      "cash": 73933.24,
+      "portfolio_value": 91837.34,
+      "daily_pnl": 33.70999999999185,
+      "daily_pnl_pct": 0.037
+    },
+    "positions": [
+      {
+        "symbol": "MPC",
+        "qty": "15",
+        "market_value": "5686.959",
+        "unrealized_pl": "1613.004",
+        "unrealized_plpc": "0.39593"
+      },
+      {
+        "symbol": "MRK",
+        "qty": "43",
+        "market_value": "5899.6",
+        "unrealized_pl": "-304.380015",
+        "unrealized_plpc": "-0.04906"
+      },
+      {
+        "symbol": "PSX",
+        "qty": "24",
+        "market_value": "6317.544",
+        "unrealized_pl": "2025.864",
+        "unrealized_plpc": "0.47204"
+      }
+    ],
+    "learning": {
+      "metrics_7d": {
+        "total_trades": 0,
+        "win_rate": null,
+        "avg_pnl_pct": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "win_loss_ratio": null,
+        "max_win_pct": null,
+        "max_loss_pct": null,
+        "total_pnl": 0,
+        "profit_factor": null,
+        "sharpe_estimate": null,
+        "expectancy": null
+      },
+      "metrics_30d": {
+        "total_trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate": 0.667,
+        "avg_pnl_pct": 0.43,
+        "avg_win_pct": 6.33,
+        "avg_loss_pct": -11.35,
+        "win_loss_ratio": 0.56,
+        "max_win_pct": 10.09,
+        "max_loss_pct": -11.35,
+        "expectancy": -6.71,
+        "total_pnl": -20.12,
+        "partial_trims_excluded": 0,
+        "profit_factor": 0.97,
+        "per_trade_sharpe": 0.04,
+        "sharpe_estimate": 0.04
+      },
+      "updated_params_snapshot": {
+        "position_size_multiplier": 0.5,
+        "confidence_buy_threshold": 0.7,
+        "trailing_stop_atr_mult": 1.5
+      }
+    },
+    "insights": [
+      "Bucket 'unknown' underperforming severely \u2014 consider reducing allocation",
+      "Bucket 'aggressive_growth' underperforming severely \u2014 consider reducing allocation"
+    ]
+  }
+]
