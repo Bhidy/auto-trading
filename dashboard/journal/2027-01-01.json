@@ -1,0 +1,76 @@
+[
+  {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-02T01:13:26.595757+00:00",
+    "mode": "end-of-day",
+    "account": {
+      "equity": 91774.53,
+      "cash": 73933.24,
+      "portfolio_value": 91774.53,
+      "daily_pnl": -0.8600000000005821,
+      "daily_pnl_pct": -0.001
+    },
+    "positions": [
+      {
+        "symbol": "MPC",
+        "qty": "15",
+        "market_value": "5686.8",
+        "unrealized_pl": "1612.845",
+        "unrealized_plpc": "0.39589"
+      },
+      {
+        "symbol": "MRK",
+        "qty": "43",
+        "market_value": "5907.77",
+        "unrealized_pl": "-296.210015",
+        "unrealized_plpc": "-0.04775"
+      },
+      {
+        "symbol": "PSX",
+        "qty": "24",
+        "market_value": "6246.72",
+        "unrealized_pl": "1955.04",
+        "unrealized_plpc": "0.45554"
+      }
+    ],
+    "learning": {
+      "metrics_7d": {
+        "total_trades": 0,
+        "win_rate": null,
+        "avg_pnl_pct": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "win_loss_ratio": null,
+        "max_win_pct": null,
+        "max_loss_pct": null,
+        "total_pnl": 0,
+        "profit_factor": null,
+        "sharpe_estimate": null,
+        "expectancy": null
+      },
+      "metrics_30d": {
+        "total_trades": 0,
+        "win_rate": null,
+        "avg_pnl_pct": null,
+        "avg_win": null,
+        "avg_loss": null,
+        "win_loss_ratio": null,
+        "max_win_pct": null,
+        "max_loss_pct": null,
+        "total_pnl": 0,
+        "profit_factor": null,
+        "sharpe_estimate": null,
+        "expectancy": null
+      },
+      "updated_params_snapshot": {
+        "position_size_multiplier": 0.5,
+        "confidence_buy_threshold": 0.7,
+        "trailing_stop_atr_mult": 1.5
+      }
+    },
+    "insights": [
+      "Bucket 'unknown' underperforming severely \u2014 consider reducing allocation",
+      "Bucket 'aggressive_growth' underperforming severely \u2014 consider reducing allocation"
+    ]
+  }
+]

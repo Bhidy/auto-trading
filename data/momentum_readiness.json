@@ -1,10 +1,10 @@
 {
   "status": "in_progress",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "activated_at": "2026-07-06",
   "basis": "p1_account_level",
-  "days_on_paper": 179,
-  "track_days_measured": 127,
+  "days_on_paper": 180,
+  "track_days_measured": 128,
   "oos_sharpe": -0.48,
   "max_drawdown_pct": 8.98,
   "momentum_fills": 19,
@@ -19,7 +19,7 @@
   },
   "checks": {
     "days_on_paper": {
-      "value": 179,
+      "value": 180,
       "threshold": 90,
       "op": ">=",
       "pass": true

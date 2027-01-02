@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:24:59.824656+00:00",
+  "timestamp": "2027-01-02T01:13:26.595329+00:00",
   "overall": {
     "total_trades": 93,
     "wins": 32,
@@ -33,22 +33,18 @@
     "expectancy": null
   },
   "last_30_days": {
-    "total_trades": 1,
-    "wins": 1,
-    "losses": 0,
-    "win_rate": 1.0,
-    "avg_pnl_pct": 2.56,
-    "avg_win_pct": 2.56,
-    "avg_loss_pct": 0,
-    "win_loss_ratio": 1.0,
-    "max_win_pct": 2.56,
-    "max_loss_pct": 2.56,
-    "expectancy": 162.92,
-    "total_pnl": 162.92,
-    "partial_trims_excluded": 0,
-    "profit_factor": 162.92,
-    "per_trade_sharpe": 0,
-    "sharpe_estimate": 0
+    "total_trades": 0,
+    "win_rate": null,
+    "avg_pnl_pct": null,
+    "avg_win": null,
+    "avg_loss": null,
+    "win_loss_ratio": null,
+    "max_win_pct": null,
+    "max_loss_pct": null,
+    "total_pnl": 0,
+    "profit_factor": null,
+    "sharpe_estimate": null,
+    "expectancy": null
   },
   "by_bucket": {
     "momentum": {

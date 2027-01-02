@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-01T01:24:59.758643+00:00",
-  "total_equity": 290132.2,
-  "gross_exposure_pct": 57.197,
+  "timestamp": "2027-01-02T01:13:26.549829+00:00",
+  "total_equity": 290169.2,
+  "gross_exposure_pct": 57.19,
   "by_symbol": {
     "MPC": {
       "market_value": 4073.95,
@@ -85,7 +85,7 @@
     },
     "XLE": {
       "market_value": 7527.59,
-      "pct_of_total": 2.595,
+      "pct_of_total": 2.594,
       "books": [
         "portfolio_2"
       ]
@@ -127,7 +127,7 @@
     },
     "DG": {
       "market_value": 5476.48,
-      "pct_of_total": 1.888,
+      "pct_of_total": 1.887,
       "books": [
         "portfolio_3"
       ]
@@ -141,7 +141,7 @@
     },
     "DBMF": {
       "market_value": 7402.92,
-      "pct_of_total": 2.552,
+      "pct_of_total": 2.551,
       "books": [
         "portfolio_3"
       ]
@@ -155,7 +155,7 @@
     },
     "IEF": {
       "market_value": 7193.99,
-      "pct_of_total": 2.48,
+      "pct_of_total": 2.479,
       "books": [
         "portfolio_3"
       ]
@@ -178,15 +178,15 @@
   "by_sector": {
     "Unknown": {
       "market_value": 96924.79,
-      "pct_of_total": 33.407
+      "pct_of_total": 33.403
     },
     "Consumer": {
       "market_value": 5476.48,
-      "pct_of_total": 1.888
+      "pct_of_total": 1.887
     },
     "ETF": {
       "market_value": 63545.12,
-      "pct_of_total": 21.902
+      "pct_of_total": 21.899
     }
   },
   "single_name_cap_pct": 10.0,
@@ -194,7 +194,7 @@
   "single_name_breaches": [],
   "sector_breaches": [],
   "cluster_exposure_pct": {
-    "mega_cap_tech_ai": 6.86
+    "mega_cap_tech_ai": 6.859
   },
   "max_cluster_exposure_pct": 55.0,
   "cluster_breaches": [],
